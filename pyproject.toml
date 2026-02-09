@@ -8,6 +8,7 @@ dependencies = [
     "httpx>=0.28.1",
     "pytest>=9.0.2",
     "pytest-cov>=7.0.0",
+    "pytest-localserver>=0.10.0",
     "pytest-recording>=0.13.4",
     "time-machine>=3.2.0",
     "trustme>=1.2.1",
