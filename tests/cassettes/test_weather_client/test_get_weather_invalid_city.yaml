@@ -1,0 +1,37 @@
+interactions:
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - geocoding-api.open-meteo.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://geocoding-api.open-meteo.com/v1/search?name=ThisCityDoesNotExist12345&count=1&language=en&format=json
+  response:
+    body:
+      string: !!binary |
+        eJyrVkpPzUstSizJzM8rycxNjc8tVrIy0DM1NLcwMTU0rQUAwWkKkw==
+    headers:
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - deflate
+      Content-Length:
+      - '40'
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Mon, 09 Feb 2026 07:25:29 GMT
+      X-Encoding-Time:
+      - 0.0019669532775878906 ms
+    status:
+      code: 200
+      message: OK
+version: 1

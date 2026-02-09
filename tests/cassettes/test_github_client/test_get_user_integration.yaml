@@ -1,0 +1,88 @@
+interactions:
+- request:
+    body: ''
+    headers:
+      Accept:
+      - application/vnd.github.v3+json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - api.github.com
+      User-Agent:
+      - pytest-workshop-demo
+    method: GET
+    uri: https://api.github.com/users/octocat
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAAA5VU0W6bMBT9lcrPtA6EppmlaH2oJu0hm6ql09QXZIwLdzI2sg1REvXfd41Zk+Vh
+        Ek+Yq3vOPRzfw4koU4MmjBjhjeCeJAQqwu7Xy2yZJkSbShahQLZPz6ufv74p8fsl3x6/HrfPmw02
+        84F7boveKuxpvO8cozQW3V0NvunL3kkrjPZS+zthWtrTyP552OTIUNuJYxyDhSuuDiaeCEYyR89i
+        G9+qq+lx6th97nszSpk9Yq+l/oeefoBQVTyDrucTIOhEjW8k+oTy38NHg/OzpIyAEw0PvI9A4dB3
+        K6s5ciYIitlr1HGiVnZm5OpLJyx0HoyeJesfIBIZW3MNRz6bCIEO8UHQLAEjAIFywPWahYyIE+0s
+        DFwcgg1WCgkDejqf7QqKZP7QSVzoF7xxfAsXXwwg98VU7/pSgQjeg5cFr9qQwjeunMTU8TZAd428
+        +f4RS9znjusD1h/jhiO2xPRe5G7a/LGaYLIxz3ih2PCD65svlmsBTpjgVssBA6t7pRLSgJW8VDgx
+        vpdg/h79Hryf1jaKii1RfBHNZ+uETIVxS0konKPDsvQhX1wEiLBPCRE406PT+MdhJFuk6e0ivc3u
+        d+ma5Tlbrl6DZ1112ZOtxp5sl2Yse2B59kre/wBcOLq7wAQAAA==
+    headers:
+      Accept-Ranges:
+      - bytes
+      Access-Control-Allow-Origin:
+      - '*'
+      Access-Control-Expose-Headers:
+      - ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining,
+        X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes,
+        X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO,
+        X-GitHub-Request-Id, Deprecation, Sunset
+      Cache-Control:
+      - public, max-age=60, s-maxage=60
+      Content-Encoding:
+      - gzip
+      Content-Length:
+      - '493'
+      Content-Security-Policy:
+      - default-src 'none'
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Mon, 09 Feb 2026 07:24:33 GMT
+      ETag:
+      - W/"d99d3cd159264f61452f1f5bd3312c47d5d35cf827d0f881497a6b590496c9ef"
+      Last-Modified:
+      - Thu, 22 Jan 2026 12:27:42 GMT
+      Referrer-Policy:
+      - origin-when-cross-origin, strict-origin-when-cross-origin
+      Server:
+      - github.com
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubdomains; preload
+      Vary:
+      - Accept,Accept-Encoding, Accept, X-Requested-With
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - deny
+      X-GitHub-Media-Type:
+      - github.v3; format=json
+      X-GitHub-Request-Id:
+      - E7FA:27289E:1C780A9:20F873E:69898BB1
+      X-RateLimit-Limit:
+      - '60'
+      X-RateLimit-Remaining:
+      - '59'
+      X-RateLimit-Reset:
+      - '1770625473'
+      X-RateLimit-Resource:
+      - core
+      X-RateLimit-Used:
+      - '1'
+      X-XSS-Protection:
+      - '0'
+      x-github-api-version-selected:
+      - '2022-11-28'
+    status:
+      code: 200
+      message: OK
+version: 1
