@@ -5,11 +5,18 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "click>=8.1.0",
     "httpx>=0.28.1",
+    "httpx-retries>=0.4.5",
+    "pydantic>=2.0.0",
     "pytest>=9.0.2",
     "pytest-cov>=7.0.0",
     "pytest-localserver>=0.10.0",
     "pytest-recording>=0.13.4",
+    "respx>=0.22.0",
     "time-machine>=3.2.0",
     "trustme>=1.2.1",
 ]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

@@ -1,11 +1,13 @@
 import pytest
 import httpx
-from github_client import GitHubClient
+from github_client import GitHubClient, GitHubUser
+
 
 @pytest.fixture
 def github_client():
     # For public endpoints, no token is strictly required for the demo
     return GitHubClient()
+
 
 @pytest.mark.vcr
 def test_get_user_integration(github_client):
@@ -15,10 +17,12 @@ def test_get_user_integration(github_client):
     """
     # 'octocat' is the canonical test user
     user = github_client.get_user("octocat")
-    
-    assert user["login"] == "octocat"
-    assert "id" in user
-    assert "url" in user
+
+    assert isinstance(user, GitHubUser)
+    assert user.login == "octocat"
+    assert user.id > 0
+    assert "github.com" in user.url
+
 
 @pytest.mark.vcr
 def test_get_nonexistent_user(github_client):
@@ -27,5 +31,5 @@ def test_get_nonexistent_user(github_client):
     """
     with pytest.raises(httpx.HTTPStatusError) as excinfo:
         github_client.get_user("this-user-definitely-does-not-exist-12345")
-    
+
     assert excinfo.value.response.status_code == 404

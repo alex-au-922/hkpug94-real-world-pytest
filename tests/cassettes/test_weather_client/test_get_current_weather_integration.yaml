@@ -9,69 +9,18 @@ interactions:
       Connection:
       - keep-alive
       Host:
-      - geocoding-api.open-meteo.com
-      User-Agent:
-      - python-httpx/0.28.1
-    method: GET
-    uri: https://geocoding-api.open-meteo.com/v1/search?name=Berlin&count=1&language=en&format=json
-  response:
-    body:
-      string: !!binary |
-        eJxFkMFugzAMhl8F+YxYghNSOG6rdtmh0o7ThKLiVkiQoJBM6qq++5KWwvXzL/+ffQVHcxj8DM33
-        FfoOmrKWjMs6B6NHggZeyQ29gRwG7XsfushkWchSoIrMmvMCORaCM4k50EC/MWsNNEoULIcTaR8c
-        tUebgnA4fL7FfUcbjHeXJ33fR6a7sTe83TzUwvDOKikU7nBhYmUSo6/vR/qzJu3aB2cnelnVJzuF
-        YVFCUVYoRYKzT93pdOCsrlRMckSh4Geze6iUnAmxwtjwQW7U5rIqR/TltafMnrK19mG+/jDPYqTz
-        z4HYnnuLhWcy5O6O6ZB2jFqsqBgyVe9u/9FDgSM=
-    headers:
-      Connection:
-      - keep-alive
-      Content-Encoding:
-      - deflate
-      Content-Length:
-      - '257'
-      Content-Type:
-      - application/json; charset=utf-8
-      Date:
-      - Mon, 09 Feb 2026 07:25:26 GMT
-      X-Encoding-Time:
-      - 0.003039836883544922 ms
-    status:
-      code: 200
-      message: OK
-- request:
-    body: ''
-    headers:
-      Accept:
-      - '*/*'
-      Accept-Encoding:
-      - gzip, deflate
-      Connection:
-      - keep-alive
-      Host:
       - api.open-meteo.com
       User-Agent:
       - python-httpx/0.28.1
     method: GET
-    uri: https://api.open-meteo.com/v1/forecast?latitude=52.52437&longitude=13.41053&current=temperature_2m%2Crelative_humidity_2m%2Cweather_code&wind_speed_unit=ms
+    uri: https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&current_weather=true
   response:
     body:
-      string: !!binary |
-        eJx0UEtuwyAQvUqF1J1tDfgXvO2iq+6yR449SZAMRBgctZHv1DP0ZB27afpTd+j9hwsb2qBD7JE1
-        pchKkbDB2cMV4XlWcCnlJmEHtOhJ6mzQBpUZWQMZ1LwqinqTgwDgsswTFkOn3H4/YlAjds72izBh
-        i+nFWcpkj09b9gWodrfzOOk1+sbigNMVKaqM/F30Hm1Q0epAiZfVT3I9uk0FnCzaBvRTOxD4WUwt
-        aE7L7OhRCUPU2+sDwR6XqydUx2h0r8PzB3lP1BnbcESvOrd8ADsbd7c+59uGb+0CRJWCSEFuoW54
-        +WOGBPg7IIWs+K9f8t/1NZ/ndwAAAP//AwBm0Ifb
+      string: '{"latitude":52.52,"longitude":13.419998,"generationtime_ms":0.05519390106201172,"utc_offset_seconds":0,"timezone":"GMT","timezone_abbreviation":"GMT","elevation":38.0,"current_weather_units":{"time":"iso8601","interval":"seconds","temperature":"°C","windspeed":"km/h","winddirection":"°","is_day":"","weathercode":"wmo
+        code"},"current_weather":{"time":"2026-02-10T03:00","interval":900,"temperature":0.2,"windspeed":7.1,"winddirection":120,"is_day":0,"weathercode":3}}'
     headers:
-      Connection:
-      - keep-alive
-      Content-Encoding:
-      - deflate
       Content-Type:
       - application/json; charset=utf-8
-      Date:
-      - Mon, 09 Feb 2026 07:25:28 GMT
-      Transfer-Encoding:
-      - chunked
     status:
       code: 200
       message: OK
