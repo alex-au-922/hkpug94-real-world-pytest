@@ -1,0 +1,3702 @@
+interactions:
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1473'
+      CF-RAY:
+      - 9cc109fa4ebeae64-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:51 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1473'
+      CF-RAY:
+      - 9cc109fb9d174a46-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:51 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1473'
+      CF-RAY:
+      - 9cc109fd6ada6b6f-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:52 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1474'
+      CF-RAY:
+      - 9cc109ff29f88433-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:52 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1474'
+      CF-RAY:
+      - 9cc10a01de158279-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:52 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1474'
+      CF-RAY:
+      - 9cc10a031f6a8463-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:53 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1475'
+      CF-RAY:
+      - 9cc10a046999a9c2-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:53 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1475'
+      CF-RAY:
+      - 9cc10a05a9ee4a94-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:53 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1475'
+      CF-RAY:
+      - 9cc10a070aa44a81-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:53 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1475'
+      CF-RAY:
+      - 9cc10a08cbb66a92-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:54 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1475'
+      CF-RAY:
+      - 9cc10a0a3f7e842d-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:54 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1476'
+      CF-RAY:
+      - 9cc10a0b88814a84-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:54 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1476'
+      CF-RAY:
+      - 9cc10a0f38b6846a-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:55 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1476'
+      CF-RAY:
+      - 9cc10a107f746b62-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:55 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1477'
+      CF-RAY:
+      - 9cc10a12befc8463-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:55 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1477'
+      CF-RAY:
+      - 9cc10a140ffe4a0f-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:55 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1477'
+      CF-RAY:
+      - 9cc10a15d9cf4a3a-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:56 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1477'
+      CF-RAY:
+      - 9cc10a170c97808c-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:56 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1478'
+      CF-RAY:
+      - 9cc10a18d8574a3f-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:56 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1478'
+      CF-RAY:
+      - 9cc10a1a1aec8085-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:56 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1478'
+      CF-RAY:
+      - 9cc10a1b6826a9a9-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:57 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1479'
+      CF-RAY:
+      - 9cc10a1f49714a63-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:57 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1479'
+      CF-RAY:
+      - 9cc10a2088e9a9b6-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:57 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1479'
+      CF-RAY:
+      - 9cc10a224f934a48-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:58 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1479'
+      CF-RAY:
+      - 9cc10a238e3b8f0c-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:58 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1480'
+      CF-RAY:
+      - 9cc10a253d527db2-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:58 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1480'
+      CF-RAY:
+      - 9cc10a26f9978410-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:58 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1480'
+      CF-RAY:
+      - 9cc10a284c186b69-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:59 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1480'
+      CF-RAY:
+      - 9cc10a298b018265-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:59 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1481'
+      CF-RAY:
+      - 9cc10a2acaab808e-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:17:59 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1481'
+      CF-RAY:
+      - 9cc10a2f5fd7b3a4-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:00 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1482'
+      CF-RAY:
+      - 9cc10a31fdf877f1-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:00 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1482'
+      CF-RAY:
+      - 9cc10a354b2ca9bf-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:01 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1483'
+      CF-RAY:
+      - 9cc10a3688c34a9c-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:01 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1483'
+      CF-RAY:
+      - 9cc10a37de7eb016-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:01 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1483'
+      CF-RAY:
+      - 9cc10a39bedcc4ed-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:01 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1483'
+      CF-RAY:
+      - 9cc10a3b0dd94a0d-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:02 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1484'
+      CF-RAY:
+      - 9cc10a409cb24a36-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:02 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1484'
+      CF-RAY:
+      - 9cc10a41df186a87-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:03 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1485'
+      CF-RAY:
+      - 9cc10a43aaa06b63-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:03 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1485'
+      CF-RAY:
+      - 9cc10a44fa7349fd-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:03 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1485'
+      CF-RAY:
+      - 9cc10a4648814a5c-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:03 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1485'
+      CF-RAY:
+      - 9cc10a478ce44a69-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:04 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1486'
+      CF-RAY:
+      - 9cc10a49581f77f1-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:04 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1486'
+      CF-RAY:
+      - 9cc10a4aad3d8097-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:04 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1486'
+      CF-RAY:
+      - 9cc10a4bfdec8f1e-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:04 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1486'
+      CF-RAY:
+      - 9cc10a4f5a454a93-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:05 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1487'
+      CF-RAY:
+      - 9cc10a51a8f98422-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:05 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1487'
+      CF-RAY:
+      - 9cc10a530e044a36-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:05 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - jsonplaceholder.typicode.com
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://jsonplaceholder.typicode.com/todos/1
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/6vmUlBQKi1OLfJMUbJSMNQBcTMRzJLMkpxUIE8pJTUnNbmktFghsbQEhFNzlcAK
+        kvNzC3JSS1JBWtISc4pTuWoBN9wBt1MAAAA=
+    headers:
+      Age:
+      - '1487'
+      CF-RAY:
+      - 9cc10a546ad549f7-TPE
+      Cache-Control:
+      - max-age=43200
+      Connection:
+      - keep-alive
+      Content-Encoding:
+      - gzip
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Wed, 11 Feb 2026 04:18:06 GMT
+      Server:
+      - cloudflare
+      Transfer-Encoding:
+      - chunked
+      access-control-allow-credentials:
+      - 'true'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - HIT
+      etag:
+      - W/"53-hfEnumeNh6YirfjyjaujcOPPT+s"
+      expires:
+      - '-1'
+      nel:
+      - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
+      pragma:
+      - no-cache
+      report-to:
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\u0026ts=1765213586"}],"max_age":3600}'
+      reporting-endpoints:
+      - heroku-nel="https://nel.heroku.com/reports?s=g7nkU2OcZuREpoDSEMBEUHnoo5AVyUroAaKPp5%2BGucg%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1765213586"
+      vary:
+      - Origin, Accept-Encoding
+      via:
+      - 2.0 heroku-router
+      x-content-type-options:
+      - nosniff
+      x-powered-by:
+      - Express
+      x-ratelimit-limit:
+      - '1000'
+      x-ratelimit-remaining:
+      - '975'
+      x-ratelimit-reset:
+      - '1765213596'
+    status:
+      code: 200
+      message: OK
+version: 1
