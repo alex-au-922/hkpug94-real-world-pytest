@@ -138,6 +138,7 @@ def process_upload(s3_client, bucket_name, file_name):
 
 *   **Unit Tests** verify logic in isolation.
 *   **Integration Tests** verify connections.
+*   **Level 4:** "Real" Network Tests (HookDNS / Socket Hijacking - *Advanced*)
 
 In 2026, we build Agents. Agents are dynamic.
 You cannot mock the internals of an Agent that decides *how* to call an API at runtime.
@@ -204,7 +205,7 @@ async def test_agent_stock_check():
 ### You Must Be God of Your Environment
 To test resilience, you need to control:
 1.  **Time** (`time-machine`)
-2.  **Network** (`hookdns` / Socket Hijacking)
+2.  **Network** (`hookdns` / Socket Hijacking - *Note: L3/L4 only*)
 
 </div>
 
@@ -259,24 +260,21 @@ with dns_override("api.stripe.com", "127.0.0.1"):
 
 ---
 
-# Testing Fallbacks
+# Testing Fallbacks (Retry Config)
 
 <!-- classes: code-slide -->
 
 <div style="font-size: 24px;">
 
-### When to use `unittest.mock`?
-**Only for validation (Spying).**
-Use it to prove *how many times* something was called, not to fake the data.
+### Dependency Injection allows Retry Config
+Don't mock the retry loop. Inject the strategy.
 
 ```python
-def test_retry_logic():
-    # We use VCR for the data/errors
-    # We use Mock to spy on the retry count
-    with patch.object(api_client, '_request', wraps=api_client._request) as spy:
-        result = agent.run("Retry me")
-        
-    assert spy.call_count == 3
+# Production
+client = httpx.Client(transport=RetryTransport(retries=3))
+
+# Testing (Fail Fast)
+client = httpx.Client(transport=RetryTransport(retries=0))
 ```
 
 </div>
@@ -292,9 +290,9 @@ def test_retry_logic():
 ### "How do we do this fast?"
 
 ### Spec-Driven Development (SDD)
-1.  **Record:** Loom video rambling about the feature.
-2.  **Transcribe:** AI generates a Markdown Spec.
-3.  **Generate:** AI reads the Spec -> Writes Pytest skeleton.
+1.  **Standards:** `specs/standards/` defines the skills.
+2.  **Spec:** AI generates a Markdown Spec.
+3.  **Code:** AI writes Pytest skeleton from Spec.
 
 ### Value
 The Spec is the **Long Term Memory**.
@@ -315,7 +313,7 @@ When tests fail, you blame the Spec, not the code.
 1.  **Design:** Inject dependencies.
 2.  **Truth:** Use VCR (Blackbox) over Manual Mocks.
 3.  **Control:** Hijack Time & DNS.
-4.  **Workflow:** SDD (Video -> Spec -> Test).
+4.  **Workflow:** SDD (Spec -> Test).
 
 <br>
 

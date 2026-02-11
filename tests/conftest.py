@@ -6,9 +6,8 @@ import threading
 import trustme
 import ssl
 from http.server import HTTPServer, BaseHTTPRequestHandler
-
-sys.path.append(os.path.join(os.path.dirname(__file__), "."))
-import hookdns
+from hookdns import hosts
+from github_client import GitHubClient
 
 @pytest.fixture(scope="session")
 def ca():
@@ -46,21 +45,28 @@ def mock_server(server_cert):
     yield httpd
     httpd.shutdown()
 
-@pytest.fixture(autouse=True)
+@pytest.fixture()
 def chaos_dns(mock_server, ca):
     """
     The Full "Last Mile" Solution:
     1. HookDNS redirects 'api.github.com' -> '127.0.0.1' (DNS Spoofing).
-    2. HookDNS redirects Port 443 -> 8888 (Port Forwarding Patch).
+    2. We patch the port to 8888 because we can't bind 443 in CI.
     3. Trustme injects our Fake CA into the SSL Context so the client trusts us.
     """
     
     # Magic Step: Trust the Fake CA globally for this test session
-    # (httpx will look at SSL_CERT_FILE or we can patch ssl.create_default_context)
     with ca.cert_pem.tempfile() as ca_bundle:
         os.environ["SSL_CERT_FILE"] = str(ca_bundle)
         os.environ["REQUESTS_CA_BUNDLE"] = str(ca_bundle)
         
-        # Enable the redirection
-        with hookdns.block(allow=["localhost", "127.0.0.1"], redirect="127.0.0.1", redirect_port=8888):
-            yield
+        # Save original URL
+        original_base = GitHubClient.BASE_URL
+        
+        # Redirect domain to localhost IP
+        with hosts({"api.github.com": "127.0.0.1", "api.example.com": "127.0.0.1"}):
+             # Patch the URL to use our local port
+            GitHubClient.BASE_URL = "https://api.github.com:8888"
+            try:
+                yield
+            finally:
+                GitHubClient.BASE_URL = original_base

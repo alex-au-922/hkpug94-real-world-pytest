@@ -26,17 +26,16 @@ class GitHubClient:
         "Accept": "application/vnd.github.v3+json",
     }
 
-    def __init__(self, token: Optional[str] = None, client: Optional[httpx.Client] = None):
+    def __init__(self, client: httpx.Client):
         """
         Args:
-            token: Optional GitHub PAT.
-            client: Optional httpx.Client for dependency injection.
+            client: httpx.Client for dependency injection (must be pre-configured with auth).
         """
-        self.client = client or httpx.Client()
-        # Build headers: start from class defaults, add auth if provided
-        self.headers = dict(self.DEFAULT_HEADERS)
-        if token:
-            self.headers["Authorization"] = f"token {token}"
+        self.client = client
+        # Ensure default headers are present if not already
+        for k, v in self.DEFAULT_HEADERS.items():
+            if k not in self.client.headers:
+                self.client.headers[k] = v
 
     def get_user(self, username: str) -> GitHubUser:
         """
@@ -46,7 +45,7 @@ class GitHubClient:
         """
         url = f"{self.BASE_URL}/users/{username}"
 
-        response = self.client.get(url, headers=self.headers)
+        response = self.client.get(url)
         response.raise_for_status()
 
         return GitHubUser.model_validate(response.json())

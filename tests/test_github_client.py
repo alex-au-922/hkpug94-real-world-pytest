@@ -1,12 +1,20 @@
 import pytest
 import httpx
+import os
 from github_client import GitHubClient, GitHubUser
 
 
 @pytest.fixture
 def github_client():
-    # For public endpoints, no token is strictly required for the demo
-    return GitHubClient()
+    # Inject a client. Prefer real token if available (to avoid rate limits), 
+    # otherwise anonymous (no auth header) is better than a fake one (which causes 401).
+    token = os.getenv("GITHUB_TOKEN")
+    headers = {}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+        
+    http_client = httpx.Client(headers=headers)
+    return GitHubClient(http_client)
 
 
 @pytest.mark.vcr

@@ -950,6 +950,15 @@ wheels = [
 ]
 
 [[package]]
+name = "hookdns"
+version = "2.0.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/6a/91/58bc591329a2ed6459d30e29ef143f69e8ab9abd23745da44892405aac75/hookdns-2.0.1.tar.gz", hash = "sha256:9cc2ac1561ba013890a89258baebfd46d172700a41dafac2ba0448020e867742", size = 9908, upload-time = "2025-11-22T10:15:31.989Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ac/15/fd51b0ecc6d2b316fdbdad5580a941385e1a8c75fd16cebe03d1433fe7a7/hookdns-2.0.1-py3-none-any.whl", hash = "sha256:d731b1011285f8b4e3e775b3129b52c85cec7898b333d851c7da83f9c51c35c0", size = 9601, upload-time = "2025-11-22T10:15:30.807Z" },
+]
+
+[[package]]
 name = "httpcore"
 version = "1.0.9"
 source = { registry = "https://pypi.org/simple" }
@@ -2240,7 +2249,14 @@ dependencies = [
     { name = "httpx" },
     { name = "httpx-retries" },
     { name = "pydantic" },
+]
+
+[package.dev-dependencies]
+dev = [
+    { name = "hookdns" },
+    { name = "pydantic-ai" },
     { name = "pytest" },
+    { name = "pytest-asyncio" },
     { name = "pytest-cov" },
     { name = "pytest-localserver" },
     { name = "pytest-recording" },
@@ -2249,31 +2265,26 @@ dependencies = [
     { name = "trustme" },
 ]
 
-[package.dev-dependencies]
-dev = [
-    { name = "pydantic-ai" },
-    { name = "pytest-asyncio" },
-]
-
 [package.metadata]
 requires-dist = [
     { name = "click", specifier = ">=8.1.0" },
     { name = "httpx", specifier = ">=0.28.1" },
     { name = "httpx-retries", specifier = ">=0.4.5" },
     { name = "pydantic", specifier = ">=2.0.0" },
+]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "hookdns", specifier = ">=1.0.0" },
+    { name = "pydantic-ai", specifier = ">=1.58.0" },
     { name = "pytest", specifier = ">=9.0.2" },
+    { name = "pytest-asyncio", specifier = ">=1.3.0" },
     { name = "pytest-cov", specifier = ">=7.0.0" },
     { name = "pytest-localserver", specifier = ">=0.10.0" },
     { name = "pytest-recording", specifier = ">=0.13.4" },
     { name = "respx", specifier = ">=0.22.0" },
     { name = "time-machine", specifier = ">=3.2.0" },
     { name = "trustme", specifier = ">=1.2.1" },
-]
-
-[package.metadata.requires-dev]
-dev = [
-    { name = "pydantic-ai", specifier = ">=1.58.0" },
-    { name = "pytest-asyncio", specifier = ">=1.3.0" },
 ]
 
 [[package]]
