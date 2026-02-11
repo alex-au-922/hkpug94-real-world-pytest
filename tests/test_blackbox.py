@@ -9,7 +9,7 @@ from urllib.parse import urlparse
 from pytest_localserver.https import SecureContentServer
 
 @contextlib.contextmanager
-def socket_hijack(target_port, destination_port):
+def socket_redirect(target_port, destination_port):
     """
     Context manager that monkeypatches socket.connect to redirect connections.
     If connecting to 127.0.0.1:target_port, redirect to 127.0.0.1:destination_port.
@@ -90,13 +90,13 @@ def test_perfect_blackbox(httpsserver):
     
     # 2. The Magic
     # - hookdns: maps api.example.com -> 127.0.0.1
-    # - socket_hijack: maps 127.0.0.1:443 -> 127.0.0.1:<random_port>
+    # - socket_redirect: maps 127.0.0.1:443 -> 127.0.0.1:<random_port>
     # - trust_cert: tells requests to trust the CA that signed the server's cert
     
     real_port = urlparse(httpsserver.url).port
     
     with hosts({"api.example.com": "127.0.0.1"}), \
-         socket_hijack(target_port=443, destination_port=real_port), \
+         socket_redirect(target_port=443, destination_port=real_port), \
          trust_cert(httpsserver.ssl_certificate_file):
          
         # 3. Execute Request

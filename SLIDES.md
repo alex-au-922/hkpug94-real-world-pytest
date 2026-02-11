@@ -234,8 +234,33 @@ Trick the socket.
 ```python
 # Redirect api.stripe.com -> 127.0.0.1
 # The Agent code DOES NOT CHANGE.
-with dns_override("api.stripe.com", "127.0.0.1"):
+with hookdns.hosts({"api.stripe.com": "127.0.0.1"}):
     agent.run("Check subscription") 
+```
+
+---
+
+# The Socket Redirect Hack (Code)
+
+<!-- classes: code-slide -->
+
+### `socket_redirect` Context Manager
+Redirects traffic from `127.0.0.1:443` -> `127.0.0.1:<random_port>` so your Agent thinks it's hitting HTTPS/443.
+
+```python
+@contextlib.contextmanager
+def socket_redirect(target_port, destination_port):
+    original_connect = socket.socket.connect
+
+    def new_connect(self, address):
+        if isinstance(address, tuple) and len(address) >= 2:
+            ip, port = address
+            if ip == "127.0.0.1" and port == target_port:
+                address = (ip, destination_port)
+        return original_connect(self, address)
+
+    with patch("socket.socket.connect", new=new_connect):
+        yield
 ```
 
 ---

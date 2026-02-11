@@ -22,14 +22,31 @@ We patch `socket.getaddrinfo` (DNS) and `socket.socket.connect` (TCP) to transpa
 ## Usage
 
 ```python
-# tests/conftest.py
+# tests/test_blackbox.py
 
-@pytest.fixture(autouse=True)
-def intercept_traffic(mock_server, ca):
-    # Redirect api.github.com -> 127.0.0.1:8888
-    # And trust the fake cert
-    with ca.cert_pem.tempfile() as ca_bundle:
-        os.environ["SSL_CERT_FILE"] = str(ca_bundle)
-        with hookdns.block(allow=["localhost"], redirect="127.0.0.1", redirect_port=8888):
-            yield
+def test_perfect_blackbox(httpsserver):
+    # 1. Setup Mock Server Response
+    httpsserver.serve_content('{"status": "hacked"}', headers={"Content-Type": "application/json"})
+    
+    real_port = urlparse(httpsserver.url).port
+    
+    # 2. The Magic
+    # - hookdns.hosts: maps api.example.com -> 127.0.0.1
+    # - socket_redirect: maps 127.0.0.1:443 -> 127.0.0.1:<random_port>
+    with hosts({"api.example.com": "127.0.0.1"}), \
+         socket_redirect(target_port=443, destination_port=real_port), \
+         trust_cert(httpsserver.ssl_certificate_file):
+         
+        # 3. Execute Request (Implicit Port 443)
+        resp = requests.get("https://api.example.com/foo")
+        
+        assert resp.status_code == 200
 ```
+
+### Components
+
+#### `hookdns.hosts`
+Patches `socket.getaddrinfo` to return specific IPs for specific hostnames.
+
+#### `socket_redirect`
+Patches `socket.socket.connect`. If connecting to `127.0.0.1` on `target_port` (e.g. 443), it redirects to `destination_port` (the random port of the local httpsserver).
