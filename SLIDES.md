@@ -1,4 +1,4 @@
-# Workshop: Real World Testing Patterns
+# Taming Regression: Real World Pytest
 <!-- classes: title-slide -->
 
 ## Moving Beyond "It Works on My Machine"
@@ -10,12 +10,12 @@
 <br>
 <br>
 
-**Presenter Name**
-*Senior Software Engineer*
+**Alex Au**
+*HKPUG #94*
 
 ---
 
-# The Pain: "Who Trusts Their Suite?"
+# 0-3 mins: The "I Hate Testing" Intro
 
 <!-- classes: center-slide -->
 
@@ -56,20 +56,19 @@ We are targeting the gap between *Unit Tests* (fast, isolated, fake) and *E2E Te
 
 ---
 
-# Design for Testability: The "Chill Tip"
+# 3-8 mins: Design for Testability
 
 <!-- classes: big-quote -->
 
 <div style="font-size: 24px;">
 
 ## "If it's hard to test, your design is wrong."
+— *The Chill Tip*
 
 <br>
 
-When you find yourself fighting your test suite—writing 50 lines of setup for 2 lines of assertion—stop.
-
+When you find yourself writing 50 lines of setup for 2 lines of assertion—stop.
 The code is screaming at you. Listen to it.
-Hard-to-test code usually means **tight coupling** and **hidden dependencies**.
 
 </div>
 
@@ -128,29 +127,7 @@ def process_upload(s3_client, bucket_name, file_name):
 
 ---
 
-# The Kent Beck Moment
-
-<!-- classes: center-slide -->
-
-<div style="font-size: 24px;">
-
-<br>
-
-> ## "I get paid for code that works, not for tests, so my philosophy is to test as little as possible to reach a given level of confidence."
-> 
-> — **Kent Beck** (Creator of Extreme Programming)
-
-<br>
-
-**Takeaway:**
-Don't write tests for 100% coverage. Write tests for 100% confidence. 
-If a test doesn't help you sleep at night, delete it.
-
-</div>
-
----
-
-# Section 3: Integration is Truth
+# 8-14 mins: Integration is Truth
 
 <!-- classes: center-slide -->
 
@@ -159,288 +136,189 @@ If a test doesn't help you sleep at night, delete it.
 ### The Philosophy
 **Integration > Unit**
 
-*   **Unit Tests** prove that a bolt fits a nut.
-*   **Integration Tests** prove the bike doesn't fall apart when you ride it.
+*   **Unit Tests** verify logic in isolation.
+*   **Integration Tests** verify connections.
 
-In modern microservices, the complexity isn't in the *logic*—it's in the *connections*.
-Testing the connection points is where the value lies.
+In 2026, we build Agents. Agents are dynamic.
+You cannot mock the internals of an Agent that decides *how* to call an API at runtime.
 
 </div>
 
 ---
 
-# The Scenario: Stripe & OpenAI
+# The Scenario: Pydantic AI Agent
 
 <!-- classes: center-slide -->
 
 <div style="font-size: 24px;">
 
-### Real World Challenge
-You are building a billing system that uses **Stripe** and an AI feature using **OpenAI**.
+### The Challenge
+You have an Agent with a `check_stock_price` tool.
+The Agent decides when to call it.
 
-### The Dilemma
-1.  **Live API?** Slow, costs money, requires network, flaky.
-2.  **Manual Mock?** Fast, free, but you have to write huge JSON blobs manually.
+### The Bad Way (Manual Mocks)
+`mock.return_value = {...}`
+*   Fragile: If the Agent changes the tool schema, test passes but prod fails.
+*   Lying: You are testing your imagination of the API.
 
-*How do we get the best of both?*
-
-</div>
-
----
-
-# The Bad Way: Manual Mocks
-
-<!-- classes: code-slide -->
-
-<div style="font-size: 24px;">
-
-### Why Manual Mocks are Fragile
-1.  **Drift:** API changes, but your mock stays the same.
-2.  **Labor:** Writing 500 lines of fake JSON is boring.
-3.  **Lies:** You aren't testing reality; you're testing your imagination of reality.
-
-```python
-# ❌ THE LIE
-class MockStripe:
-    def charge(self, amount):
-        # What if Stripe changes the response format?
-        # Your test still passes!
-        return {"status": "succeeded", "id": "ch_fake"} 
-```
+### The Good Way (The Proxy)
+**VCR (pytest-recording)**
+1.  Hit the REAL LLM & REAL Tool once.
+2.  Capture the truth.
+3.  Freeze it.
 
 </div>
 
 ---
 
-# The Good Way: VCR & Proxy Pattern
+# VCR: The "Aha!" Moment
 
 <!-- classes: code-slide -->
 
 <div style="font-size: 24px;">
-
-### Enter `pytest-vcr` (The Cassette Player)
-1.  **First Run:** The test hits the REAL Stripe API. It records the interaction to a YAML file.
-2.  **Second Run:** The test intercepts the request and replays the YAML.
 
 ```python
 @pytest.mark.vcr
-def test_create_customer():
-    # 1. Hits real API (once)
-    # 2. Replays from disk (forever after)
-    resp = stripe.Customer.create(email="test@example.com")
-    assert resp["id"].startswith("cus_")
+async def test_agent_stock_check():
+    agent = Agent(model, tools=[stock_tool])
+    
+    # 1. First run: Hits OpenAI + Real Stock API
+    # 2. Replays from 'cassettes/test_agent_stock_check.yaml'
+    result = await agent.run("What is Apple's price?")
+    
+    assert "AAPL" in result.data
 ```
 
-**Zero mocking code required.**
+> "I didn't write this mock data. The internet wrote it for me."
 
 </div>
 
 ---
 
-# The "Aha!" Moment
-
-<!-- classes: big-quote -->
-
-<div style="font-size: 24px;">
-
-<br>
-
-## "I didn't write this mock data. The internet wrote it for me."
-
-<br>
-
-*   **Autogenerated Mocks:** Your test data is a snapshot of reality.
-*   **Deterministic:** Same input, same output, every time.
-*   **Fast:** Replaying a YAML file takes milliseconds.
-
-</div>
-
----
-
-# Section 4: Chaos & Environment
+# 14-18 mins: Controlling Chaos
 
 <!-- classes: center-slide -->
 
 <div style="font-size: 24px;">
 
-### Controlling the Universe
-To test effectively, you must be a god of your environment. You need to control:
-1.  **Time**
-2.  **Network**
+### You Must Be God of Your Environment
+To test resilience, you need to control:
+1.  **Time** (`time-machine`)
+2.  **Network** (`hookdns` / Socket Hijacking)
 
-### Tool 1: `time-machine`
-Don't use `sleep()`. Freeze time.
+</div>
+
+---
+
+# Time Machine
+
+<!-- classes: code-slide -->
+
+<div style="font-size: 24px;">
+
+Don't wait for `sleep()`. Freeze the universe.
 
 ```python
 import time_machine
 import datetime
 
-@time_machine.travel("2025-01-01 12:00")
-def test_new_years_bug():
-    assert datetime.now().year == 2025
+@time_machine.travel("2026-01-01 12:00")
+def test_expired_token_logic():
+    token = create_token(expires_in_hours=1)
+    
+    # ... one second later ...
+    with time_machine.travel(datetime.timedelta(hours=1, seconds=1)):
+        assert is_expired(token)
 ```
 
 </div>
 
 ---
 
-# Hacking DNS
+# Black Box HTTP Mocks (Advanced)
 
 <!-- classes: code-slide -->
 
 <div style="font-size: 24px;">
 
-### Tool 2: `hookdns` / Hosts
-Sometimes you need to trick your code into thinking `google.com` is actually `localhost`.
+### The Problem
+You want to test your Agent against a local mock server, but the Agent is hardcoded to hit `api.stripe.com`.
+Changing env vars (`STRIPE_ENDPOINT=localhost`) changes the code path.
 
-**Use Case:**
-Redirecting traffic from a 3rd party API to a local container or mock server during tests, without changing application code configuration.
+### The Solution: DNS Hijacking
+Trick the socket.
 
 ```python
-# Concept:
-# Redirect api.stripe.com -> 127.0.0.1:8000
+# Redirect api.stripe.com -> 127.0.0.1
+# The Agent code DOES NOT CHANGE.
 with dns_override("api.stripe.com", "127.0.0.1"):
-    client.charge(100) # Hits local mock server
+    agent.run("Check subscription") 
 ```
 
 </div>
 
 ---
 
-# Section 5: Resilience (Taking a Punch)
-
-<!-- classes: center-slide -->
-
-<div style="font-size: 24px;">
-
-### The "What If"
-Network blips happen. APIs go down. Rate limits get hit.
-If your code crashes on the first 503 error, your code is brittle.
-
-### Testing Resilience
-We need to simulate failure to prove we can recover.
-*   What if the first request fails?
-*   What if the second one times out?
-*   Does the retry logic work?
-
-</div>
-
----
-
-# The Solution: Retry + Mocking Sleep
+# Testing Fallbacks
 
 <!-- classes: code-slide -->
 
 <div style="font-size: 24px;">
 
-Testing backoff strategies can be slow (waiting for `sleep`).
-**Mock the sleep, keep the logic.**
+### When to use `unittest.mock`?
+**Only for validation (Spying).**
+Use it to prove *how many times* something was called, not to fake the data.
 
 ```python
-from unittest.mock import patch
-
 def test_retry_logic():
-    # Fail twice, succeed third time
-    side_effects = [ConnectionError, ConnectionError, 200]
-    
-    with patch("time.sleep") as mock_sleep: # Don't actually wait!
-        with patch.object(api, "get", side_effect=side_effects):
-            result = my_resilient_function()
-            
-    assert mock_sleep.call_count == 2
-    assert result == 200
+    # We use VCR for the data/errors
+    # We use Mock to spy on the retry count
+    with patch.object(api_client, '_request', wraps=api_client._request) as spy:
+        result = agent.run("Retry me")
+        
+    assert spy.call_count == 3
 ```
 
 </div>
 
 ---
 
-# Section 6: AI Spec Development
+# 18-24 mins: The AI Twist (SDD)
 
 <!-- classes: center-slide -->
 
 <div style="font-size: 24px;">
 
-### Testing the Untestable (LLMs)
-LLMs are **non-deterministic**. You ask for a poem twice, you get two different poems.
-How do you `assert result == "expected"`?
+### "How do we do this fast?"
 
-**You don't.**
+### Spec-Driven Development (SDD)
+1.  **Record:** Loom video rambling about the feature.
+2.  **Transcribe:** AI generates a Markdown Spec.
+3.  **Generate:** AI reads the Spec -> Writes Pytest skeleton.
 
-### The Shift
-Shift from asserting **Equality** to asserting **Properties**.
-*   Does it look like JSON?
-*   Does it have the right keys?
-*   Is the sentiment positive?
-
-</div>
-
----
-
-# Pydantic Contracts
-
-<!-- classes: code-slide -->
-
-<div style="font-size: 24px;">
-
-### Validating Structure > Content
-Use **Pydantic** to enforce the contract. If the LLM output parses into the model, the test passes.
-
-```python
-class SentimentResponse(BaseModel):
-    score: float
-    reasoning: str
-
-def test_llm_structure():
-    raw_response = ask_llm("Analyze this text")
-    
-    # Validates types, presence, and structure
-    # If LLM hallucinates a bad format, this raises ValidationError
-    validated = SentimentResponse.model_validate_json(raw_response)
-    
-    assert 0.0 <= validated.score <= 1.0
-```
+### Value
+The Spec is the **Long Term Memory**.
+When tests fail, you blame the Spec, not the code.
 
 </div>
 
 ---
 
-# Summary Checklist
+# Summary
 
 <!-- classes: center-slide -->
 
 <div style="font-size: 24px;">
 
-### The Roadmap to Confidence
+### The Roadmap
 
-1.  ✅ **Design:** Inject dependencies. Avoid global state.
-2.  ✅ **Record:** Use VCR for 3rd party APIs.
-3.  ✅ **Control:** Freeze time with `time-machine`.
-4.  ✅ **Resilience:** Test retries by mocking faults & sleep.
-5.  ✅ **Contracts:** Use Pydantic to tame non-deterministic AI outputs.
-
-**Result:** Fast, reliable tests that catch real bugs.
-
-</div>
-
----
-
-# Q&A / Links
-
-<!-- classes: center-slide -->
-
-<div style="font-size: 24px;">
-
-### Resources
-*   **Pytest:** docs.pytest.org
-*   **VCR:** github.com/kevin1024/vcrpy
-*   **Time Machine:** github.com/adamchainz/time-machine
-*   **Pydantic:** docs.pydantic.dev
+1.  **Design:** Inject dependencies.
+2.  **Truth:** Use VCR (Blackbox) over Manual Mocks.
+3.  **Control:** Hijack Time & DNS.
+4.  **Workflow:** SDD (Video -> Spec -> Test).
 
 <br>
-<br>
 
-## Thank You!
-*Now go delete those manual mocks.*
+**Write specs. Record tapes. Freeze time.**
 
 </div>

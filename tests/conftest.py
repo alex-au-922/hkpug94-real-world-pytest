@@ -18,7 +18,7 @@ def ca():
 @pytest.fixture(scope="session")
 def server_cert(ca):
     """Generates a fake server certificate for localhost."""
-    return ca.issue_cert("localhost", "127.0.0.1", "api.github.com")
+    return ca.issue_cert("localhost", "127.0.0.1", "api.github.com", "api.example.com")
 
 class MockServerHandler(BaseHTTPRequestHandler):
     def do_GET(self):
