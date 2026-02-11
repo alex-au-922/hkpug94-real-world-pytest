@@ -5,6 +5,7 @@ import os
 import threading
 import trustme
 import ssl
+from unittest.mock import patch
 from http.server import HTTPServer, BaseHTTPRequestHandler
 from hookdns import hosts
 from github_client import GitHubClient
@@ -52,21 +53,24 @@ def chaos_dns(mock_server, ca):
     1. HookDNS redirects 'api.github.com' -> '127.0.0.1' (DNS Spoofing).
     2. We patch the port to 8888 because we can't bind 443 in CI.
     3. Trustme injects our Fake CA into the SSL Context so the client trusts us.
+    
+    This allows us to test the *exact* code that runs in production (which hits api.github.com)
+    against our local mock server, without changing a single line of application code.
     """
     
     # Magic Step: Trust the Fake CA globally for this test session
     with ca.cert_pem.tempfile() as ca_bundle:
-        os.environ["SSL_CERT_FILE"] = str(ca_bundle)
-        os.environ["REQUESTS_CA_BUNDLE"] = str(ca_bundle)
-        
-        # Save original URL
-        original_base = GitHubClient.BASE_URL
-        
-        # Redirect domain to localhost IP
-        with hosts({"api.github.com": "127.0.0.1", "api.example.com": "127.0.0.1"}):
-             # Patch the URL to use our local port
-            GitHubClient.BASE_URL = "https://api.github.com:8888"
-            try:
-                yield
-            finally:
-                GitHubClient.BASE_URL = original_base
+        # Use patch.dict to safely set/unset env vars
+        with patch.dict(os.environ, {"SSL_CERT_FILE": str(ca_bundle), "REQUESTS_CA_BUNDLE": str(ca_bundle)}):
+            
+            # Save original URL
+            original_base = GitHubClient.BASE_URL
+            
+            # Redirect domain to localhost IP
+            with hosts({"api.github.com": "127.0.0.1", "api.example.com": "127.0.0.1"}):
+                 # Patch the URL to use our local port
+                GitHubClient.BASE_URL = "https://api.github.com:8888"
+                try:
+                    yield
+                finally:
+                    GitHubClient.BASE_URL = original_base

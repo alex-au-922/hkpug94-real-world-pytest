@@ -17,20 +17,30 @@
 
 # 0-3 mins: The "I Hate Testing" Intro
 
+<!-- classes: center-slide -->
+
+<div style="font-size: 24px;">
+
 ### The Scenario
-You deploy to production. CI passed. 🟩
-Ten minutes later, Sentry is screaming. 🟥
+You test locally. It works. 🟩
+You push to CI. It fails. 🟥
 
 ### The Problem
 *   **Mock Fatigue:** You mocked the database, the API, and the filesystem.
 *   **False Confidence:** Your tests passed because your mocks were perfect, but your understanding of reality was wrong.
-*   **The Result:** Passing mocks, failing production.
+*   **The Result:** Passing mocks, failing integration.
 
 > "We are testing our implementation of the mock, not the software."
+
+</div>
 
 ---
 
 # The Goal: Real World Usage @ Unit Speed
+
+<!-- classes: center-slide -->
+
+<div style="font-size: 24px;">
 
 ### What We Want
 1.  **Fidelity:** Tests that actually hit network boundaries (or look like they do).
@@ -42,11 +52,13 @@ We are targeting the gap between *Unit Tests* (fast, isolated, fake) and *E2E Te
 
 **We want the confidence of E2E with the DX of Unit.**
 
+</div>
+
 ---
 
-<!-- _class: invert -->
-
 # The Trap
+
+<!-- classes: center-slide -->
 
 # What happens when you mock everything?
 
@@ -56,28 +68,29 @@ We are targeting the gap between *Unit Tests* (fast, isolated, fake) and *E2E Te
 
 <!-- classes: big-quote -->
 
-## "If it's hard to test, your design is wrong."
-— *The Chill Tip*
+<div style="font-size: 24px;">
+
+## "I get paid for code that works, not for tests."
+— *Kent Beck*
 
 <br>
 
 When you find yourself writing 50 lines of setup for 2 lines of assertion—stop.
 The code is screaming at you. Listen to it.
 
+</div>
+
 ---
 
-# ❌ Hard to Test: The Symptoms
+# ❌ Hard to Test Code
+
+<!-- classes: code-slide -->
+
+<div style="font-size: 24px;">
 
 *   Hidden dependencies (`boto3.client` inside the function).
 *   Global state or side effects.
 *   Requires a live AWS credential to even import.
-*   **Monkeypatching required** (Gross).
-
----
-
-# ❌ Hard to Test: The Code
-
-<!-- classes: code-slide -->
 
 ```python
 import boto3
@@ -92,19 +105,20 @@ def process_upload(file_name):
     return True
 ```
 
+*To test this, you have to monkeypatch `boto3`. Gross.*
+
+</div>
+
 ---
 
-# ✅ Easy to Test: The Fix
+# ✅ Easy to Test Code
+
+<!-- classes: code-slide -->
+
+<div style="font-size: 24px;">
 
 *   **Dependency Injection:** Pass the client in.
 *   **Clear Inputs/Outputs:** The function doesn't know *how* the client is made.
-*   **No Monkeypatching:** Pass a real client, a fake client, or a magic mock. The function doesn't care.
-
----
-
-# ✅ Easy to Test: The Code
-
-<!-- classes: code-slide -->
 
 ```python
 # ✅ INJECTED DEPENDENCY
@@ -115,11 +129,15 @@ def process_upload(s3_client, bucket_name, file_name):
     return True
 ```
 
+*Now you can pass a real client, a fake client, or a magic mock. The function doesn't care.*
+
+</div>
+
 ---
 
-<!-- _class: invert -->
-
 # The Dilemma
+
+<!-- classes: center-slide -->
 
 # Real APIs are slow.
 # Mocks are lies.
@@ -128,6 +146,10 @@ def process_upload(s3_client, bucket_name, file_name):
 ---
 
 # 8-14 mins: Integration is Truth
+
+<!-- classes: center-slide -->
+
+<div style="font-size: 24px;">
 
 ### The Philosophy
 **Integration > Unit**
@@ -139,9 +161,15 @@ def process_upload(s3_client, bucket_name, file_name):
 In 2026, we build Agents. Agents are dynamic.
 You cannot mock the internals of an Agent that decides *how* to call an API at runtime.
 
+</div>
+
 ---
 
 # The Scenario: Pydantic AI Agent
+
+<!-- classes: center-slide -->
+
+<div style="font-size: 24px;">
 
 ### The Challenge
 You have an Agent with a `check_stock_price` tool.
@@ -152,23 +180,23 @@ The Agent decides when to call it.
 *   Fragile: If the Agent changes the tool schema, test passes but prod fails.
 *   Lying: You are testing your imagination of the API.
 
----
-
-# The Solution: VCR
-
-**pytest-recording**
-
+### The Good Way (The Proxy)
+**VCR (pytest-recording)**
 1.  Hit the REAL LLM & REAL Tool once.
 2.  Capture the truth.
 3.  Freeze it.
 
-> "I didn't write this mock data. The internet wrote it for me."
+**Use Real World Snapshots over Manual Mocks.**
+
+</div>
 
 ---
 
-# VCR: The Code
+# VCR: The "Aha!" Moment
 
 <!-- classes: code-slide -->
+
+<div style="font-size: 24px;">
 
 ```python
 @pytest.mark.vcr
@@ -182,11 +210,15 @@ async def test_agent_stock_check():
     assert "AAPL" in result.data
 ```
 
+> "I didn't write this mock data. The internet wrote it for me."
+
+</div>
+
 ---
 
-<!-- _class: invert -->
-
 # The Hardcoded Problem
+
+<!-- classes: center-slide -->
 
 # Your code hits port 443.
 # You want localhost.
@@ -196,14 +228,24 @@ async def test_agent_stock_check():
 
 # 14-18 mins: Controlling Chaos
 
+<!-- classes: center-slide -->
+
+<div style="font-size: 24px;">
+
 ### You Must Be God of Your Environment
 To test resilience, you need to control:
 1.  **Time** (`time-machine`)
 2.  **Network** (`hookdns` / Socket Hijacking - *Note: L3/L4 only*)
 
+</div>
+
 ---
 
 # Time Machine
+
+<!-- classes: code-slide -->
+
+<div style="font-size: 24px;">
 
 Don't wait for `sleep()`. Freeze the universe.
 
@@ -220,9 +262,15 @@ def test_expired_token_logic():
         assert is_expired(token)
 ```
 
+</div>
+
 ---
 
 # Black Box HTTP Mocks (Advanced)
+
+<!-- classes: code-slide -->
+
+<div style="font-size: 24px;">
 
 ### The Problem
 You want to test your Agent against a local mock server, but the Agent is hardcoded to hit `api.stripe.com`.
@@ -232,55 +280,42 @@ Changing env vars (`STRIPE_ENDPOINT=localhost`) changes the code path.
 Trick the socket.
 
 ```python
-# Redirect api.stripe.com -> 127.0.0.1
-# The Agent code DOES NOT CHANGE.
-with hookdns.hosts({"api.stripe.com": "127.0.0.1"}):
+import requests
+from hookdns import hosts
+
+with hosts({"api.stripe.com": "127.0.0.1"}):
     agent.run("Check subscription") 
+    r = requests.get("http://api.stripe.com")
 ```
 
----
-
-# The Socket Redirect Hack (Code)
-
-<!-- classes: code-slide -->
-
-### `socket_redirect` Context Manager
-Redirects `127.0.0.1:443` to a random local port.
-
-```python
-@contextlib.contextmanager
-def socket_redirect(target_port, dest_port):
-    real_connect = socket.socket.connect
-
-    def new_connect(self, address):
-        if address[0] == "127.0.0.1" and address[1] == target_port:
-            address = (address[0], dest_port)
-        return real_connect(self, address)
-
-    with patch("socket.socket.connect", new=new_connect):
-        yield
-```
+</div>
 
 ---
 
 # Testing Fallbacks (Retry Config)
+
+<!-- classes: code-slide -->
+
+<div style="font-size: 24px;">
 
 ### Dependency Injection allows Retry Config
 Don't mock the retry loop. Inject the strategy.
 
 ```python
 # Production
-client = httpx.Client(transport=RetryTransport(retries=3))
+settings = Settings(http_retries=3)
 
 # Testing (Fail Fast)
-client = httpx.Client(transport=RetryTransport(retries=0))
+settings = Settings(http_retries=0)
 ```
+
+</div>
 
 ---
 
-<!-- _class: invert -->
-
 # The Bottleneck
+
+<!-- classes: center-slide -->
 
 # We have fast tests.
 # Who writes them?
@@ -288,6 +323,10 @@ client = httpx.Client(transport=RetryTransport(retries=0))
 ---
 
 # 18-24 mins: The AI Twist (SDD)
+
+<!-- classes: center-slide -->
+
+<div style="font-size: 24px;">
 
 ### "How do we do this fast?"
 
@@ -300,9 +339,15 @@ client = httpx.Client(transport=RetryTransport(retries=0))
 The Spec is the **Long Term Memory**.
 When tests fail, you blame the Spec, not the code.
 
+</div>
+
 ---
 
 # Summary
+
+<!-- classes: center-slide -->
+
+<div style="font-size: 24px;">
 
 ### The Roadmap
 
@@ -314,3 +359,5 @@ When tests fail, you blame the Spec, not the code.
 <br>
 
 **Write specs. Record tapes. Freeze time.**
+
+</div>

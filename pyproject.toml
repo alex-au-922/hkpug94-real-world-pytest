@@ -22,8 +22,6 @@ dev = [
     "pytest-cov>=7.0.0",
     "pytest-localserver>=0.10.0",
     "pytest-recording>=0.13.4",
-    "respx>=0.22.0",
     "time-machine>=3.2.0",
     "trustme>=1.2.1",
-    "hookdns>=1.0.0",
 ]
