@@ -1,82 +1,109 @@
 import socket
+import os
+import contextlib
 import pytest
 import requests
 from hookdns import hosts
+from unittest.mock import patch
 from urllib.parse import urlparse
+from pytest_localserver.https import SecureContentServer
+
+@contextlib.contextmanager
+def socket_hijack(target_port, destination_port):
+    """
+    Context manager that monkeypatches socket.connect to redirect connections.
+    If connecting to 127.0.0.1:target_port, redirect to 127.0.0.1:destination_port.
+    """
+    original_connect = socket.socket.connect
+
+    def new_connect(self, address):
+        if isinstance(address, tuple) and len(address) >= 2:
+            ip, port = address
+            if ip == "127.0.0.1" and port == target_port:
+                address = (ip, destination_port)
+        return original_connect(self, address)
+
+    with patch("socket.socket.connect", new=new_connect):
+        yield
+
+@contextlib.contextmanager
+def trust_cert(cert_path):
+    """
+    Context manager that temporarily sets REQUESTS_CA_BUNDLE to trust a specific cert.
+    """
+    old_env = os.environ.get("REQUESTS_CA_BUNDLE")
+    os.environ["REQUESTS_CA_BUNDLE"] = str(cert_path)
+    try:
+        yield
+    finally:
+        if old_env is None:
+            if "REQUESTS_CA_BUNDLE" in os.environ:
+                del os.environ["REQUESTS_CA_BUNDLE"]
+        else:
+            os.environ["REQUESTS_CA_BUNDLE"] = old_env
 
 @pytest.fixture
-def socket_hijack(monkeypatch):
+def httpsserver(request, ca, server_cert):
     """
-    Fixture that monkeypatches socket.connect to redirect connections
-    destined for 127.0.0.1:443 (or 80) to a target local port.
+    Custom httpsserver fixture that uses the project's 'trustme' CA/Cert 
+    (valid for api.example.com) instead of a random self-signed cert.
     """
-    def _hijack(target_port):
-        original_connect = socket.socket.connect
-
-        def new_connect(self, address):
-            ip, port = address
-            # We assume HookDNS has already mapped the domain to 127.0.0.1.
-            # Now we intercept the default port (443 or 80) and redirect to our high-port mock.
-            if ip == "127.0.0.1" and port in [80, 443]:
-                # print(f"DEBUG: Hijacking socket {address} -> ('127.0.0.1', {target_port})")
-                address = ("127.0.0.1", target_port)
-            return original_connect(self, address)
-
-        monkeypatch.setattr(socket.socket, "connect", new_connect)
-    return _hijack
-
-def test_true_blackbox_hijack(httpserver, socket_hijack):
-    """
-    Demonstrate TRUE Blackbox Network Hijacking.
+    # Create temp files for key, cert, and CA
+    # We manually manage context entry/exit to keep files alive during test
+    key_ctx = server_cert.private_key_pem.tempfile()
+    cert_ctx = server_cert.cert_chain_pems[0].tempfile()
+    ca_ctx = ca.cert_pem.tempfile()
     
-    The URL remains 'http://api.example.com' (implying port 80).
-    1. HookDNS maps 'api.example.com' -> '127.0.0.1'
-    2. Socket Monkeypatch maps '127.0.0.1:80' -> '127.0.0.1:12345' (mock server)
+    key_path = key_ctx.__enter__()
+    cert_path = cert_ctx.__enter__()
+    ca_path = ca_ctx.__enter__()
     
-    Result: The application code doesn't change, but it hits our mock.
-    """
-    # 1. Setup Mock Server
-    httpserver.serve_content(
-        '{"status": "hijacked"}', 
-        headers={"Content-Type": "application/json"}
-    )
-    real_port = urlparse(httpserver.url).port
+    # Start the server with our trusted certs
+    server = SecureContentServer(key=key_path, cert=cert_path)
+    server.start()
     
-    # 2. Activate Socket Hijack (Port 80 -> Real Port)
-    socket_hijack(real_port)
+    # Attach the CA path so the test can reference it easily
+    server.ssl_certificate_file = ca_path
     
-    # 3. Activate DNS Hijack (Domain -> 127.0.0.1)
-    with hosts({"api.example.com": "127.0.0.1"}):
-        # 4. Make the call with the ORIGINAL URL (No port hacks!)
-        url = "http://api.example.com/foo"
+    def fin():
+        server.stop()
+        key_ctx.__exit__(None, None, None)
+        cert_ctx.__exit__(None, None, None)
+        ca_ctx.__exit__(None, None, None)
         
-        # Verify it works
-        resp = requests.get(url)
-        assert resp.status_code == 200
-        assert resp.json() == {"status": "hijacked"}
+    request.addfinalizer(fin)
+    return server
 
-def test_true_blackbox_hijack_https(httpsserver, socket_hijack):
+def test_perfect_blackbox(httpsserver):
     """
-    Demonstrate HTTPS Hijacking (Port 443).
-    Requires 'verify=False' because the mock server has a self-signed cert
-    that won't match 'api.example.com'.
+    Test 'Perfect Blackbox' network hijacking.
+    
+    Goal: Test `requests.get("https://api.example.com/foo")` (implicit port 443) 
+    and have it successfully hit a local `httpserver` on a random high port, 
+    completely transparently.
     """
-    # 1. Setup Secure Mock Server
+    # 1. Setup Mock Server Response
     httpsserver.serve_content(
-        '{"status": "secure_hijacked"}', 
+        '{"status": "hacked"}', 
         headers={"Content-Type": "application/json"}
     )
+    
+    # 2. The Magic
+    # - hookdns: maps api.example.com -> 127.0.0.1
+    # - socket_hijack: maps 127.0.0.1:443 -> 127.0.0.1:<random_port>
+    # - trust_cert: tells requests to trust the CA that signed the server's cert
+    
     real_port = urlparse(httpsserver.url).port
     
-    # 2. Activate Socket Hijack (Port 443 -> Real Port)
-    socket_hijack(real_port)
-    
-    # 3. Activate DNS Hijack
-    with hosts({"secure.example.com": "127.0.0.1"}):
-        # 4. Call HTTPS URL
-        url = "https://secure.example.com/bar"
+    with hosts({"api.example.com": "127.0.0.1"}), \
+         socket_hijack(target_port=443, destination_port=real_port), \
+         trust_cert(httpsserver.ssl_certificate_file):
+         
+        # 3. Execute Request
+        # Note: We use the REAL domain and implicit port 443.
+        # We do NOT use verify=False.
+        resp = requests.get("https://api.example.com/foo")
         
-        # We must disable verification for this demo unless we inject CA trust
-        resp = requests.get(url, verify=False)
+        # 4. Verify
         assert resp.status_code == 200
-        assert resp.json() == {"status": "secure_hijacked"}
+        assert resp.json() == {"status": "hacked"}
