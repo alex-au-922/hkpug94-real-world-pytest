@@ -56,6 +56,14 @@ We are targeting the gap between *Unit Tests* (fast, isolated, fake) and *E2E Te
 
 ---
 
+# The Trap
+
+<!-- classes: center-slide -->
+
+# What happens when you mock everything?
+
+---
+
 # 3-8 mins: Design for Testability
 
 <!-- classes: big-quote -->
@@ -127,6 +135,16 @@ def process_upload(s3_client, bucket_name, file_name):
 
 ---
 
+# The Dilemma
+
+<!-- classes: center-slide -->
+
+# Real APIs are slow.
+# Mocks are lies.
+# What now?
+
+---
+
 # 8-14 mins: Integration is Truth
 
 <!-- classes: center-slide -->
@@ -193,6 +211,16 @@ async def test_agent_stock_check():
 > "I didn't write this mock data. The internet wrote it for me."
 
 </div>
+
+---
+
+# The Hardcoded Problem
+
+<!-- classes: center-slide -->
+
+# Your code hits port 443.
+# You want localhost.
+# Do you change the code?
 
 ---
 
@@ -278,6 +306,15 @@ client = httpx.Client(transport=RetryTransport(retries=0))
 ```
 
 </div>
+
+---
+
+# The Bottleneck
+
+<!-- classes: center-slide -->
+
+# We have fast tests.
+# Who writes them?
 
 ---
 
