@@ -245,19 +245,17 @@ with hookdns.hosts({"api.stripe.com": "127.0.0.1"}):
 <!-- classes: code-slide -->
 
 ### `socket_redirect` Context Manager
-Redirects traffic from `127.0.0.1:443` -> `127.0.0.1:<random_port>` so your Agent thinks it's hitting HTTPS/443.
+Redirects `127.0.0.1:443` to a random local port.
 
 ```python
 @contextlib.contextmanager
-def socket_redirect(target_port, destination_port):
-    original_connect = socket.socket.connect
+def socket_redirect(target_port, dest_port):
+    real_connect = socket.socket.connect
 
     def new_connect(self, address):
-        if isinstance(address, tuple) and len(address) >= 2:
-            ip, port = address
-            if ip == "127.0.0.1" and port == target_port:
-                address = (ip, destination_port)
-        return original_connect(self, address)
+        if address[0] == "127.0.0.1" and address[1] == target_port:
+            address = (address[0], dest_port)
+        return real_connect(self, address)
 
     with patch("socket.socket.connect", new=new_connect):
         yield
