@@ -1,5 +1,9 @@
+import os
+from hashlib import md5
 from http import HTTPStatus
+from unittest.mock import patch
 
+import httpx
 import pytest
 import time_machine
 from click.testing import CliRunner
@@ -7,11 +11,6 @@ from hookdns import hosts
 from pytest_httpserver import HTTPServer
 
 from main import main
-
-
-@pytest.fixture
-def ancient_big_asteroids_date() -> str:
-    return "2015-09-06"
 
 
 @pytest.mark.vcr
@@ -40,7 +39,13 @@ def test_big_asteroids_with_alerts(test_model_id: str, ancient_big_asteroids_dat
     Constraint: Agent prompt says "Only alert if impact is < 48 hours from now."
     """
 
-    with time_machine.travel(f"{ancient_big_asteroids_date} 00:00:00"):
+    topic_name = "hkpug94-realworld-pytest"
+    topic_name = f"{topic_name}{md5(topic_name.encode("utf-8")).hexdigest()}"
+
+    with (
+        time_machine.travel(f"{ancient_big_asteroids_date} 00:00:00"),
+        patch.dict(os.environ, {"NOTIFICATION_TOPIC": topic_name}),
+    ):
         result = CliRunner().invoke(
             main,
             ["--model", test_model_id, "--date", ancient_big_asteroids_date],
@@ -50,6 +55,9 @@ def test_big_asteroids_with_alerts(test_model_id: str, ancient_big_asteroids_dat
     # 2015 as "9 years away" and return Safe.
     # Because we froze time, it sees "few hours away" -> Dangerous.
     assert "⚠️ Status: Dangerous ⚠️" in result.output
+
+    resp = httpx.get(f"https://ntfy.sh/{topic_name}/json?poll=1")
+    assert "IMMINENT THREAT:" in resp.text
 
 
 @pytest.mark.vcr

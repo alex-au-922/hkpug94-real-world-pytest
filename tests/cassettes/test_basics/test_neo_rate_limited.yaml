@@ -1,0 +1,164 @@
+interactions:
+- request:
+    body: '{"messages":[{"role":"system","content":"\nYou are the Planetary Defense
+      AI. Your mission is to protect Earth from asteroids.\n\nPROTOCOL:\n1. Check
+      NASA data for today''s date using the ''scan_sky'' tool.\n2. Get the current
+      system time via ''now'' tool.\n3. Analyze any asteroids found. An asteroid is
+      dangerous if it is > 100m in diameter AND marked ''hazardous''.\n\nCRITICAL
+      TIME RULE:\n4. You must calculate the time until impact.\n    - Compare the
+      asteroid''s close approach date (from tool output) with the Current System Time.\n    -
+      If the impact is MORE than 48 hours away, report status as Safe. Do NOT alert.\n    -
+      If the impact is WITHIN 48 hours (or today), proceed to Step 4.\n\nACTION:\n5.
+      Always state the reason of your judgement\n6. If there is error during any stage,
+      log the error message\n\n7. If a dangerous asteroid is imminent (< 48h), you
+      MUST use the ''trigger_alert'' tool.\n    - Message: ''IMMINENT THREAT: [Asteroid
+      Name] detected.''\n8. If no threat or threat is distant, just return your reason.\n"},{"role":"user","content":"Scan
+      the sky for 2015-09-06"}],"model":"accounts/fireworks/models/kimi-k2p5","stream":false,"tool_choice":"required","tools":[{"type":"function","function":{"name":"scan_sky","description":"","parameters":{"additionalProperties":false,"properties":{"date":{"format":"date","type":"string"}},"required":["date"],"type":"object"},"strict":true}},{"type":"function","function":{"name":"trigger_alert","description":"","parameters":{"additionalProperties":false,"properties":{"alert":{"type":"string"}},"required":["alert"],"type":"object"},"strict":true}},{"type":"function","function":{"name":"now","description":"","parameters":{"additionalProperties":false,"properties":{},"type":"object"}}},{"type":"function","function":{"name":"final_result","description":"The
+      final response which ends this conversation","parameters":{"properties":{"has_invoked_alert":{"default":false,"type":"boolean"},"reason":{"type":"string"},"error":{"default":null,"anyOf":[{"type":"string"},{"type":"null"}]}},"required":["reason"],"type":"object","additionalProperties":false}}}]}'
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '2110'
+      Content-Type:
+      - application/json
+      Host:
+      - api.fireworks.ai
+      User-Agent:
+      - pydantic-ai/1.58.0
+      X-Stainless-Arch:
+      - arm64
+      X-Stainless-Async:
+      - async:asyncio
+      X-Stainless-Lang:
+      - python
+      X-Stainless-OS:
+      - MacOS
+      X-Stainless-Package-Version:
+      - 2.20.0
+      X-Stainless-Runtime:
+      - CPython
+      X-Stainless-Runtime-Version:
+      - 3.13.5
+      authorization:
+      - Bearer DUMMY_OPENAI_KEY
+      x-stainless-read-timeout:
+      - '600'
+      x-stainless-retry-count:
+      - '0'
+    method: POST
+    uri: https://api.fireworks.ai/inference/v1/chat/completions
+  response:
+    body:
+      string: !!binary |
+        H4sIAAAAAAAA/41TTY+bMBD9K5ZPrQQESNgk3HppVanH3kqFjD0EF2Mj2yilUf57x6Rks9lLLwj8
+        PuZ5ZrhQKWhJ230jWnHYxlm7z+Ldrt3Gx+1LEUPeFLssz5smZzSipvkF3COfd8wn3AyjAi+NRohb
+        YB7QK9vv08MhLY5pRAcjQCGdcW4m7d2mlRbOxvZus0Bu08tBxn0+FsGiM5KDo+WPC5VawG9aBg9w
+        jp2AlhdqjYLg5px0nmkfNEZ70CESfmAEZ7TUp/r1+HsHZHJgyRkFjgxAvCGOM008Iq6fSWvs8i4w
+        P8nTrIjTY5y+JOQr0QAi8FujlDkvrNEab7hRZaUrnSXks7TOR8h1nZmUILwD3j95M38znxxmW4rX
+        CFY6T8gX8AuZT9ZiYOJm52EgXg4rXZvzh4+V3ibkk2Zq/gOE6ZkwpFkjhcMSkxYhzDe0QhV2xnrS
+        zIQzpYJBY3x3L4piESzxVkY5ghU4hAAIWCCh6yPgA5OYlgDjHUE12AS7GxR1MH2e0G2DJs3DKrhk
+        LVWmQTSP8IDiyf0VB6rZENBVgSizp2nA8liDXioa2lbRsqKvc6nolV6jf1I9KXWN7mGyd2HwqmX2
+        vzmQ/BzhudZP/Gyllq6rb9uGpIfGhC71oGsczCqI6LTuL+7OMPp6oSC+S/PA90zdj4psF3Z6/a/u
+        51mG1DfyWoBnMsziQjnOCcSDb3a9vqU/BPoLER1EYfIDAAA=
+    headers:
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      cf-ray:
+      - 9cca4d08d9eb69ce-LAX
+      content-encoding:
+      - gzip
+      content-type:
+      - application/json
+      date:
+      - Thu, 12 Feb 2026 07:16:31 GMT
+      fireworks-cached-prompt-tokens:
+      - '401'
+      fireworks-prompt-tokens:
+      - '402'
+      fireworks-sampling-options:
+      - '{"max_tokens": 32768, "temperature": 1.0, "top_k": 50, "top_p": 0.95, "min_p":
+        0.0, "typical_p": 1.0, "frequency_penalty": 0.0, "presence_penalty": 0.0,
+        "repetition_penalty": 1.0, "mirostat_target": null, "mirostat_lr": 0.1, "cycle_multiplier":
+        0.0, "cycle_base": 0.0, "cycle_allowed_length": 0, "cycle_sequence_breakers":
+        []}'
+      fireworks-server-processing-time:
+      - '1.336'
+      fireworks-server-received-timestamp:
+      - '1770880590.2424064'
+      fireworks-server-time-to-first-token:
+      - '0.196'
+      fireworks-speculation-prompt-matched-tokens:
+      - '0'
+      server:
+      - cloudflare
+      transfer-encoding:
+      - chunked
+      vary:
+      - Origin
+      via:
+      - 1.1 google
+      x-envoy-upstream-service-time:
+      - '1339'
+      x-ratelimit-limit-requests:
+      - '60'
+      x-ratelimit-limit-tokens-generated:
+      - '12000'
+      x-ratelimit-limit-tokens-prompt:
+      - '60000'
+      x-ratelimit-over-limit:
+      - 'no'
+      x-ratelimit-remaining-requests:
+      - '59'
+      x-ratelimit-remaining-tokens-generated:
+      - '12000'
+      x-ratelimit-remaining-tokens-prompt:
+      - '59598'
+      x-request-id:
+      - f7bdfd83-1f71-44f3-9365-e2b54122bb2a
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - api.nasa.gov
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://api.nasa.gov/neo/rest/v1/feed?api_key=DUMMY_NASA_KEY&end_date=2015-09-06&start_date=2015-09-06
+  response:
+    body:
+      string: Too Many Requests
+    headers:
+      Connection:
+      - close
+      Content-Length:
+      - '17'
+      Content-Type:
+      - text/plain; charset=utf-8
+      Date:
+      - Thu, 12 Feb 2026 07:16:31 GMT
+      Server:
+      - Werkzeug/3.1.5 Python/3.13.5
+      X-Ratelimit-Limit:
+      - '2000'
+      X-Ratelimit-Remaining:
+      - '0'
+    status:
+      code: 429
+      message: TOO MANY REQUESTS
+version: 1

@@ -70,7 +70,9 @@ def main(model: str, date: str):
             agent.run(
                 f"Scan the sky for {query_date:%Y-%m-%d}",
                 deps=DepsContext(
-                    neo_client=neo_client, notification_client=notification_client
+                    neo_client=neo_client,
+                    notification_client=notification_client,
+                    notification_topic=settings.notification.topic,
                 ),
             )
         )

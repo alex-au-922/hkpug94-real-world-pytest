@@ -15,7 +15,7 @@ class NEOSettings(BaseSettings):
 
 class NotificationSettings(BaseSettings):
     model_config = SettingsConfigDict(env_prefix="NOTIFICATION_")
-    channel_name: str = "hkpug94-asteroid-defense-2026"
+    topic: str = "hkpug94-asteroid-defense-2026"
 
 
 class Settings(BaseSettings):

@@ -14,6 +14,7 @@ from service import NEODataClient, NotificationClient
 class DepsContext:
     neo_client: httpx.Client
     notification_client: httpx.Client
+    notification_topic: str
 
 
 class AlertStatus(BaseModel):
@@ -33,4 +34,6 @@ def now(_: RunContext[DepsContext]) -> datetime:
 
 def trigger_alert(ctx: RunContext[DepsContext], alert: str) -> NtfyResponse:
     # The client doesn't know about Authn and Retry. It just knows 'trigger_alert'.
-    return NotificationClient(ctx.deps.notification_client).send_alert(alert)
+    return NotificationClient(
+        ctx.deps.notification_client, ctx.deps.notification_topic
+    ).send_alert(alert)

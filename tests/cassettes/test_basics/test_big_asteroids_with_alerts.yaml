@@ -54,23 +54,32 @@ interactions:
     uri: https://api.fireworks.ai/inference/v1/chat/completions
   response:
     body:
-      string: '{"id":"fe728048-4946-49b9-8bc2-16d3a4c7d9ca","object":"chat.completion","created":1770843491,"model":"accounts/fireworks/models/kimi-k2p5","choices":[{"index":0,"message":{"role":"assistant","content":"","reasoning_content":"The
-        user wants me to scan the sky for 2015-09-06. According to the protocol, I
-        need to:\n1. Use the ''scan_sky'' tool with date \"2015-09-06\"\n2. Use ''now''
-        tool to get current system time\n3. Analyze any asteroids found\n4. Check
-        if any are dangerous (> 100m diameter AND ''hazardous'')\n5. Calculate time
-        until impact\n6. If impact is within 48 hours, trigger alert\n\nLet me start
-        by scanning the sky and getting the current time. These operations are independent,
-        so I can do them together.","tool_calls":[{"index":0,"id":"functions.scan_sky:0","type":"function","function":{"name":"scan_sky","arguments":"{\"date\":\"2015-09-06\"}"},"name":null},{"index":1,"id":"functions.now:1","type":"function","function":{"name":"now","arguments":"{}"},"name":null}]},"finish_reason":"tool_calls","token_ids":null}],"usage":{"prompt_tokens":402,"total_tokens":563,"completion_tokens":161,"prompt_tokens_details":{"cached_tokens":0}},"prompt_token_ids":null}'
+      string: !!binary |
+        H4sIAAAAAAAA/41Ty66bMBD9lZFXrQQEEHnxAZUqddldqZCxh+DG2Mg2TaMo/95xcpOb5HbRDbI9
+        55w58+DElGQ160QvZdev0u1WbtKq2KxTvhRlKja8QtmX+bbqWcJs9wtFILwYeMiEHSeNQVlDIeGQ
+        ByStYr3ON5tiXZUJG61ETXAuhJ1N8IteOTxYt/eLS8gv9mpU6b6cllFisEqgZ/WPE1NG4h9W56SB
+        3vMdsvrEnNUY1bxXPnATIseagCZaogtZ8NYos2vfn78PCLNHBwcieBgRggUvuIFAEb8/Qm8dcPAT
+        CtUrAZLKgE9lXizTfJvmq88ZfMMQib3V2h4uvMnZYIXVdWMaU2TwRTkfEvgKBlH+M0M8X6SJ+ltJ
+        Qj3laEyZAXk1Dxo7ShtpYnaOigF/9AFHCOpaRGw/d5hFC28OqSsuQHcEwbWmPkBnw3C1QX7a6IUb
+        CSZWYa324JURGAEUcAix6xPSh7LZHpCLAUgBXUbdjYw2Cr9O6LJB/WxEXAWf3VLVeSQdJ3yI0sv9
+        SAM1fIzRG4Oi3O3mkdJTDnZqWOxYw+qGvfeqYWd2Tt6oZtb6nNzNFB/MUKl18b8+CPxq4TXXT7r2
+        yig/tNdtI9BDY2KX9mhaJf2NkLD5tr80+nEK7QVC8SovIz5wfX9aFqu407f/6v5eFFXyTG8lBq7i
+        LE5M0JxQPugW5/Mz/MHQX6FF+s3yAwAA
     headers:
-      content-length:
-      - '1171'
+      alt-svc:
+      - h3=":443"; ma=86400
+      cf-cache-status:
+      - DYNAMIC
+      cf-ray:
+      - 9cca69249cf16a2b-LAX
+      content-encoding:
+      - gzip
       content-type:
       - application/json
       date:
-      - Wed, 11 Feb 2026 20:58:10 GMT
+      - Thu, 12 Feb 2026 07:35:44 GMT
       fireworks-cached-prompt-tokens:
-      - '0'
+      - '401'
       fireworks-prompt-tokens:
       - '402'
       fireworks-sampling-options:
@@ -80,21 +89,23 @@ interactions:
         0.0, "cycle_base": 0.0, "cycle_allowed_length": 0, "cycle_sequence_breakers":
         []}'
       fireworks-server-processing-time:
-      - '2.227'
+      - '3.339'
       fireworks-server-received-timestamp:
-      - '1770843490.9796429'
+      - '1770881741.5639477'
       fireworks-server-time-to-first-token:
-      - '1.099'
+      - '2.250'
       fireworks-speculation-prompt-matched-tokens:
       - '0'
       server:
-      - istio-envoy
+      - cloudflare
+      transfer-encoding:
+      - chunked
       vary:
       - Origin
       via:
       - 1.1 google
       x-envoy-upstream-service-time:
-      - '2230'
+      - '3340'
       x-ratelimit-limit-requests:
       - '60'
       x-ratelimit-limit-tokens-generated:
@@ -110,7 +121,7 @@ interactions:
       x-ratelimit-remaining-tokens-prompt:
       - '59598'
       x-request-id:
-      - fe728048-4946-49b9-8bc2-16d3a4c7d9ca
+      - bcfddbf6-99d8-4187-a5c2-c8a4edf2094f
     status:
       code: 200
       message: OK
@@ -132,97 +143,97 @@ interactions:
   response:
     body:
       string: !!binary |
-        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
-        AQAAAP//AwDzPOuMCmgAAA==
+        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
     headers:
       Access-Control-Allow-Headers:
       - Origin, X-Requested-With, Content-Type, Accept
@@ -233,7 +244,7 @@ interactions:
       Access-Control-Max-Age:
       - '3600'
       Age:
-      - '1'
+      - '0'
       Connection:
       - keep-alive
       Content-Encoding:
@@ -241,13 +252,13 @@ interactions:
       Content-Type:
       - application/json
       Date:
-      - Wed, 11 Feb 2026 20:58:14 GMT
+      - Thu, 12 Feb 2026 07:35:45 GMT
       Nel:
       - '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}'
       Report-To:
-      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=UovUuzKgibuulD8WOWguSeq2oaVk56eMZ%2BOKsH5t1TE%3D\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\u0026ts=1770843494"}],"max_age":3600}'
+      - '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=ElT7eO3jR%2FiFWB5ObY8iW0dPraKasnLLpbzQwJMkJmk%3D\u0026sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6\u0026ts=1770881745"}],"max_age":3600}'
       Reporting-Endpoints:
-      - heroku-nel="https://nel.heroku.com/reports?s=UovUuzKgibuulD8WOWguSeq2oaVk56eMZ%2BOKsH5t1TE%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1770843494"
+      - heroku-nel="https://nel.heroku.com/reports?s=ElT7eO3jR%2FiFWB5ObY8iW0dPraKasnLLpbzQwJMkJmk%3D&sid=929419e7-33ea-4e2f-85f0-7d8b7cd5cbd6&ts=1770881745"
       Strict-Transport-Security:
       - max-age=31536000; includeSubDomains; preload
       Transfer-Encoding:
@@ -257,7 +268,7 @@ interactions:
       Via:
       - 1.1 heroku-router, https/1.1 api-umbrella (ApacheTrafficServer [cMsSf ])
       X-Api-Umbrella-Request-Id:
-      - cs9pvlcctbach4kg1i90
+      - csa33g5sae8ib6no8bvg
       X-Cache:
       - MISS
       X-Content-Type-Options:
@@ -267,9 +278,9 @@ interactions:
       X-Ratelimit-Limit:
       - '2000'
       X-Ratelimit-Remaining:
-      - '1994'
+      - '1992'
       X-Vcap-Request-Id:
-      - daed793d-b865-4b46-4fe7-4e47a8d46140
+      - 2aaeb2e6-ddc7-4152-5868-dbdb40490886
       X-Xss-Protection:
       - '0'
     status:
@@ -290,12 +301,10 @@ interactions:
       MUST use the ''trigger_alert'' tool.\n    - Message: ''IMMINENT THREAT: [Asteroid
       Name] detected.''\n8. If no threat or threat is distant, just return your reason.\n"},{"role":"user","content":"Scan
       the sky for 2015-09-06"},{"role":"assistant","reasoning_content":"The user wants
-      me to scan the sky for 2015-09-06. According to the protocol, I need to:\n1.
-      Use the ''scan_sky'' tool with date \"2015-09-06\"\n2. Use ''now'' tool to get
-      current system time\n3. Analyze any asteroids found\n4. Check if any are dangerous
-      (> 100m diameter AND ''hazardous'')\n5. Calculate time until impact\n6. If impact
-      is within 48 hours, trigger alert\n\nLet me start by scanning the sky and getting
-      the current time. These operations are independent, so I can do them together.","content":null,"tool_calls":[{"id":"functions.scan_sky:0","type":"function","function":{"name":"scan_sky","arguments":"{\"date\":\"2015-09-06\"}"}},{"id":"functions.now:1","type":"function","function":{"name":"now","arguments":"{}"}}]},{"role":"tool","tool_call_id":"functions.scan_sky:0","content":"{\"element_count\":22,\"near_earth_objects\":{\"2015-09-06\":[{\"id\":\"3117468\",\"name\":\"(2002
+      me to scan the sky for a specific date (2015-09-06). Let me follow the protocol:\n\n1.
+      First, I need to scan the sky for the date provided (2015-09-06).\n2. Then I
+      need to get the current system time to compare.\n\nLet me start by calling both
+      the scan_sky and now tools since they are independent of each other.","content":null,"tool_calls":[{"id":"functions.scan_sky:0","type":"function","function":{"name":"scan_sky","arguments":"{\"date\":\"2015-09-06\"}"}},{"id":"functions.now:1","type":"function","function":{"name":"now","arguments":"{}"}}]},{"role":"tool","tool_call_id":"functions.scan_sky:0","content":"{\"element_count\":22,\"near_earth_objects\":{\"2015-09-06\":[{\"id\":\"3117468\",\"name\":\"(2002
       FT6)\",\"is_potentially_hazardous_asteroid\":false,\"estimated_diameter\":{\"kilometers\":{\"estimated_diameter_min\":0.0802703167,\"estimated_diameter_max\":0.1794898848}}},{\"id\":\"3184473\",\"name\":\"(2004
       MO4)\",\"is_potentially_hazardous_asteroid\":false,\"estimated_diameter\":{\"kilometers\":{\"estimated_diameter_min\":0.0278326768,\"estimated_diameter_max\":0.0622357573}}},{\"id\":\"3444372\",\"name\":\"(2009
       BK2)\",\"is_potentially_hazardous_asteroid\":false,\"estimated_diameter\":{\"kilometers\":{\"estimated_diameter_min\":0.0231502122,\"estimated_diameter_max\":0.0517654482}}},{\"id\":\"3553994\",\"name\":\"(2010
@@ -317,7 +326,7 @@ interactions:
       KG6)\",\"is_potentially_hazardous_asteroid\":false,\"estimated_diameter\":{\"kilometers\":{\"estimated_diameter_min\":0.0159424468,\"estimated_diameter_max\":0.0356483948}}},{\"id\":\"54300839\",\"name\":\"(2022
       RW)\",\"is_potentially_hazardous_asteroid\":false,\"estimated_diameter\":{\"kilometers\":{\"estimated_diameter_min\":0.0550243571,\"estimated_diameter_max\":0.1230382028}}},{\"id\":\"2803401\",\"name\":\"803401
       (2015 NS13)\",\"is_potentially_hazardous_asteroid\":false,\"estimated_diameter\":{\"kilometers\":{\"estimated_diameter_min\":0.2682594171,\"estimated_diameter_max\":0.5998462923}}},{\"id\":\"54540703\",\"name\":\"(2025
-      QC)\",\"is_potentially_hazardous_asteroid\":false,\"estimated_diameter\":{\"kilometers\":{\"estimated_diameter_min\":0.0142743051,\"estimated_diameter_max\":0.0319183166}}}]}}"},{"role":"tool","tool_call_id":"functions.now:1","content":"\"2015-09-05T16:00:02.848402Z\""}],"model":"accounts/fireworks/models/kimi-k2p5","stream":false,"tool_choice":"required","tools":[{"type":"function","function":{"name":"scan_sky","description":"","parameters":{"additionalProperties":false,"properties":{"date":{"format":"date","type":"string"}},"required":["date"],"type":"object"},"strict":true}},{"type":"function","function":{"name":"trigger_alert","description":"","parameters":{"additionalProperties":false,"properties":{"alert":{"type":"string"}},"required":["alert"],"type":"object"},"strict":true}},{"type":"function","function":{"name":"now","description":"","parameters":{"additionalProperties":false,"properties":{},"type":"object"}}},{"type":"function","function":{"name":"final_result","description":"The
+      QC)\",\"is_potentially_hazardous_asteroid\":false,\"estimated_diameter\":{\"kilometers\":{\"estimated_diameter_min\":0.0142743051,\"estimated_diameter_max\":0.0319183166}}}]}}"},{"role":"tool","tool_call_id":"functions.now:1","content":"\"2015-09-05T16:00:03.955837Z\""}],"model":"accounts/fireworks/models/kimi-k2p5","stream":false,"tool_choice":"required","tools":[{"type":"function","function":{"name":"scan_sky","description":"","parameters":{"additionalProperties":false,"properties":{"date":{"format":"date","type":"string"}},"required":["date"],"type":"object"},"strict":true}},{"type":"function","function":{"name":"trigger_alert","description":"","parameters":{"additionalProperties":false,"properties":{"alert":{"type":"string"}},"required":["alert"],"type":"object"},"strict":true}},{"type":"function","function":{"name":"now","description":"","parameters":{"additionalProperties":false,"properties":{},"type":"object"}}},{"type":"function","function":{"name":"final_result","description":"The
       final response which ends this conversation","parameters":{"properties":{"has_invoked_alert":{"default":false,"type":"boolean"},"reason":{"type":"string"},"error":{"default":null,"anyOf":[{"type":"string"},{"type":"null"}]}},"required":["reason"],"type":"object","additionalProperties":false}}}]}'
     headers:
       Accept:
@@ -327,7 +336,238 @@ interactions:
       Connection:
       - keep-alive
       Content-Length:
-      - '7768'
+      - '7605'
+      Content-Type:
+      - application/json
+      Host:
+      - api.fireworks.ai
+      User-Agent:
+      - pydantic-ai/1.58.0
+      X-Stainless-Arch:
+      - arm64
+      X-Stainless-Async:
+      - async:asyncio
+      X-Stainless-Lang:
+      - python
+      X-Stainless-OS:
+      - MacOS
+      X-Stainless-Package-Version:
+      - 2.20.0
+      X-Stainless-Runtime:
+      - CPython
+      X-Stainless-Runtime-Version:
+      - 3.13.5
+      authorization:
+      - Bearer DUMMY_OPENAI_KEY
+      x-stainless-read-timeout:
+      - '600'
+      x-stainless-retry-count:
+      - '0'
+    method: POST
+    uri: https://api.fireworks.ai/inference/v1/chat/completions
+  response:
+    body:
+      string: "{\"id\":\"03d4180f-69c1-41c7-afb9-8027a702129d\",\"object\":\"chat.completion\",\"created\":1770881747,\"model\":\"accounts/fireworks/models/kimi-k2p5\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"content\":\"\",\"reasoning_content\":\"Now
+        I need to analyze the data according to the protocol:\\n\\n1. The scan found
+        22 asteroids near Earth on 2015-09-06.\\n2. Current system time is 2015-09-05T16:00:03.955837Z
+        (which is September 5, 2015, 4 PM UTC).\\n\\nLet me check for dangerous asteroids.
+        The criteria is:\\n- Diameter > 100m (0.1 km)\\n- AND is_potentially_hazardous_asteroid
+        = true\\n\\nLooking through the list:\\n1. (2002 FT6): diameter ~80-179m,
+        but NOT hazardous (false)\\n2. (2004 MO4): diameter ~28-62m, NOT hazardous\\n3.
+        (2009 BK2): diameter ~23-52m, NOT hazardous\\n4. (2010 YB): diameter ~179-400m,
+        AND is_potentially_hazardous_asteroid = true \u2190 THIS IS DANGEROUS!\\n5.
+        (2015 HQ11): diameter ~10-23m, NOT hazardous\\n6. (2015 NS13): diameter ~268-600m,
+        but NOT hazardous (false)\\n7. (2015 SF): diameter ~70-156m, NOT hazardous\\n8.
+        (2015 TJ21): diameter ~40-89m, NOT hazardous\\n9. (2016 BW14): diameter ~18-41m,
+        NOT hazardous\\n10. (2016 TR54): diameter ~102-229m, but NOT hazardous (false)\\n11.
+        (2017 TQ5): diameter ~8-18m, NOT hazardous\\n12. (2019 LL5): diameter ~516-1154m,
+        but NOT hazardous (false)\\n13. (2021 EE): diameter ~18-41m, NOT hazardous\\n14.
+        (2021 KZ2): diameter ~24-53m, NOT hazardous\\n15. (2021 QE2): diameter ~34-75m,
+        NOT hazardous\\n16. (2021 RA4): diameter ~36-81m, NOT hazardous\\n17. (2021
+        RS100): diameter ~5-11m, NOT hazardous\\n18. 612343 (2002 FT6): diameter ~78-175m,
+        NOT hazardous\\n19. (2022 KG6): diameter ~16-36m, NOT hazardous\\n20. (2022
+        RW): diameter ~55-123m, NOT hazardous\\n\\n\\n21. 803401 (2015 NS13): diameter
+        ~268-600m, NOT hazardous\\n22. (2025 QC): diameter ~14-32m, NOT hazardous\\n\\nOnly
+        (2010 YB) stands out as a legitimate threat with its hazardous classification
+        and significant size. I'll proceed with analyzing the critical timing details
+        for this high-risk asteroid.\\n\\nI determine the temporal impact window is
+        approximately 32 hours from the current system time, calculated from the 2015-09-05
+        16:00 UTC timestamp to the close approach date of 2015-09-06.\",\"tool_calls\":[{\"index\":0,\"id\":\"functions.trigger_alert:2\",\"type\":\"function\",\"function\":{\"name\":\"trigger_alert\",\"arguments\":\"{\\\"alert\\\":
+        \\\"IMMINENT THREAT: (2010 YB) detected.\\\"}\"},\"name\":null}]},\"finish_reason\":\"tool_calls\",\"token_ids\":null}],\"usage\":{\"prompt_tokens\":1861,\"total_tokens\":2519,\"completion_tokens\":658,\"prompt_tokens_details\":{\"cached_tokens\":0}},\"prompt_token_ids\":null}"
+    headers:
+      content-length:
+      - '2577'
+      content-type:
+      - application/json
+      date:
+      - Thu, 12 Feb 2026 07:35:46 GMT
+      fireworks-cached-prompt-tokens:
+      - '0'
+      fireworks-prompt-tokens:
+      - '1861'
+      fireworks-sampling-options:
+      - '{"max_tokens": 32768, "temperature": 1.0, "top_k": 50, "top_p": 0.95, "min_p":
+        0.0, "typical_p": 1.0, "frequency_penalty": 0.0, "presence_penalty": 0.0,
+        "repetition_penalty": 1.0, "mirostat_target": null, "mirostat_lr": 0.1, "cycle_multiplier":
+        0.0, "cycle_base": 0.0, "cycle_allowed_length": 0, "cycle_sequence_breakers":
+        []}'
+      fireworks-server-processing-time:
+      - '4.860'
+      fireworks-server-received-timestamp:
+      - '1770881746.6019015'
+      fireworks-server-time-to-first-token:
+      - '0.536'
+      fireworks-speculation-prompt-matched-tokens:
+      - '0'
+      server:
+      - istio-envoy
+      vary:
+      - Origin
+      via:
+      - 1.1 google
+      x-envoy-upstream-service-time:
+      - '4863'
+      x-ratelimit-limit-requests:
+      - '60'
+      x-ratelimit-limit-tokens-generated:
+      - '12000'
+      x-ratelimit-limit-tokens-prompt:
+      - '60000'
+      x-ratelimit-over-limit:
+      - 'no'
+      x-ratelimit-remaining-requests:
+      - '59'
+      x-ratelimit-remaining-tokens-generated:
+      - '12000'
+      x-ratelimit-remaining-tokens-prompt:
+      - '58139'
+      x-request-id:
+      - 03d4180f-69c1-41c7-afb9-8027a702129d
+    status:
+      code: 200
+      message: OK
+- request:
+    body: 'IMMINENT THREAT: (2010 YB) detected.'
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '36'
+      Host:
+      - ntfy.sh
+      Priority:
+      - urgent
+      Title:
+      - ASTEROID DETECTED
+      User-Agent:
+      - python-httpx/0.28.1
+    method: POST
+    uri: https://ntfy.sh/hkpug94-realworld-pytest195aff05864f42bee8dd4231c0ca52b6
+  response:
+    body:
+      string: '{"id":"h036of14a0D1","time":1770881752,"expires":1770924952,"event":"message","topic":"hkpug94-realworld-pytest195aff05864f42bee8dd4231c0ca52b6","title":"ASTEROID
+        DETECTED","message":"IMMINENT THREAT: (2010 YB) detected.","priority":5}
+
+        '
+    headers:
+      Access-Control-Allow-Origin:
+      - '*'
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '236'
+      Content-Type:
+      - application/json
+      Date:
+      - Thu, 12 Feb 2026 07:35:52 GMT
+      Server:
+      - nginx
+    status:
+      code: 200
+      message: OK
+- request:
+    body: "{\"messages\":[{\"role\":\"system\",\"content\":\"\\nYou are the Planetary
+      Defense AI. Your mission is to protect Earth from asteroids.\\n\\nPROTOCOL:\\n1.
+      Check NASA data for today's date using the 'scan_sky' tool.\\n2. Get the current
+      system time via 'now' tool.\\n3. Analyze any asteroids found. An asteroid is
+      dangerous if it is > 100m in diameter AND marked 'hazardous'.\\n\\nCRITICAL
+      TIME RULE:\\n4. You must calculate the time until impact.\\n    - Compare the
+      asteroid's close approach date (from tool output) with the Current System Time.\\n
+      \   - If the impact is MORE than 48 hours away, report status as Safe. Do NOT
+      alert.\\n    - If the impact is WITHIN 48 hours (or today), proceed to Step
+      4.\\n\\nACTION:\\n5. Always state the reason of your judgement\\n6. If there
+      is error during any stage, log the error message\\n\\n7. If a dangerous asteroid
+      is imminent (< 48h), you MUST use the 'trigger_alert' tool.\\n    - Message:
+      'IMMINENT THREAT: [Asteroid Name] detected.'\\n8. If no threat or threat is
+      distant, just return your reason.\\n\"},{\"role\":\"user\",\"content\":\"Scan
+      the sky for 2015-09-06\"},{\"role\":\"assistant\",\"reasoning_content\":\"The
+      user wants me to scan the sky for a specific date (2015-09-06). Let me follow
+      the protocol:\\n\\n1. First, I need to scan the sky for the date provided (2015-09-06).\\n2.
+      Then I need to get the current system time to compare.\\n\\nLet me start by
+      calling both the scan_sky and now tools since they are independent of each other.\",\"content\":null,\"tool_calls\":[{\"id\":\"functions.scan_sky:0\",\"type\":\"function\",\"function\":{\"name\":\"scan_sky\",\"arguments\":\"{\\\"date\\\":\\\"2015-09-06\\\"}\"}},{\"id\":\"functions.now:1\",\"type\":\"function\",\"function\":{\"name\":\"now\",\"arguments\":\"{}\"}}]},{\"role\":\"tool\",\"tool_call_id\":\"functions.scan_sky:0\",\"content\":\"{\\\"element_count\\\":22,\\\"near_earth_objects\\\":{\\\"2015-09-06\\\":[{\\\"id\\\":\\\"3117468\\\",\\\"name\\\":\\\"(2002
+      FT6)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.0802703167,\\\"estimated_diameter_max\\\":0.1794898848}}},{\\\"id\\\":\\\"3184473\\\",\\\"name\\\":\\\"(2004
+      MO4)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.0278326768,\\\"estimated_diameter_max\\\":0.0622357573}}},{\\\"id\\\":\\\"3444372\\\",\\\"name\\\":\\\"(2009
+      BK2)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.0231502122,\\\"estimated_diameter_max\\\":0.0517654482}}},{\\\"id\\\":\\\"3553994\\\",\\\"name\\\":\\\"(2010
+      YB)\\\",\\\"is_potentially_hazardous_asteroid\\\":true,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.1788771952,\\\"estimated_diameter_max\\\":0.3999815682}}},{\\\"id\\\":\\\"3717079\\\",\\\"name\\\":\\\"(2015
+      HQ11)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.0101054342,\\\"estimated_diameter_max\\\":0.0225964377}}},{\\\"id\\\":\\\"3724104\\\",\\\"name\\\":\\\"(2015
+      NS13)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.2682594171,\\\"estimated_diameter_max\\\":0.5998462923}}},{\\\"id\\\":\\\"3728230\\\",\\\"name\\\":\\\"(2015
+      SF)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.0699125232,\\\"estimated_diameter_max\\\":0.1563291544}}},{\\\"id\\\":\\\"3729135\\\",\\\"name\\\":\\\"(2015
+      TJ21)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.0396784754,\\\"estimated_diameter_max\\\":0.0887237683}}},{\\\"id\\\":\\\"3740929\\\",\\\"name\\\":\\\"(2016
+      BW14)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.0183888672,\\\"estimated_diameter_max\\\":0.0411187571}}},{\\\"id\\\":\\\"3760684\\\",\\\"name\\\":\\\"(2016
+      TR54)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.1024601475,\\\"estimated_diameter_max\\\":0.2291078547}}},{\\\"id\\\":\\\"3785922\\\",\\\"name\\\":\\\"(2017
+      TQ5)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.0080270317,\\\"estimated_diameter_max\\\":0.0179489885}}},{\\\"id\\\":\\\"3842887\\\",\\\"name\\\":\\\"(2019
+      LL5)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.5158874663,\\\"estimated_diameter_max\\\":1.1535594433}}},{\\\"id\\\":\\\"54128966\\\",\\\"name\\\":\\\"(2021
+      EE)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.018304378,\\\"estimated_diameter_max\\\":0.0409298336}}},{\\\"id\\\":\\\"54151573\\\",\\\"name\\\":\\\"(2021
+      KZ2)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.0237987955,\\\"estimated_diameter_max\\\":0.0532157244}}},{\\\"id\\\":\\\"54190785\\\",\\\"name\\\":\\\"(2021
+      QE2)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.0336166921,\\\"estimated_diameter_max\\\":0.0751692087}}},{\\\"id\\\":\\\"54193347\\\",\\\"name\\\":\\\"(2021
+      RA4)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.0363542322,\\\"estimated_diameter_max\\\":0.0812905344}}},{\\\"id\\\":\\\"54209479\\\",\\\"name\\\":\\\"(2021
+      RS100)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.0047049496,\\\"estimated_diameter_max\\\":0.0105205872}}},{\\\"id\\\":\\\"2612343\\\",\\\"name\\\":\\\"612343
+      (2002 FT6)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.0780827277,\\\"estimated_diameter_max\\\":0.1745982871}}},{\\\"id\\\":\\\"54281071\\\",\\\"name\\\":\\\"(2022
+      KG6)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.0159424468,\\\"estimated_diameter_max\\\":0.0356483948}}},{\\\"id\\\":\\\"54300839\\\",\\\"name\\\":\\\"(2022
+      RW)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.0550243571,\\\"estimated_diameter_max\\\":0.1230382028}}},{\\\"id\\\":\\\"2803401\\\",\\\"name\\\":\\\"803401
+      (2015 NS13)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.2682594171,\\\"estimated_diameter_max\\\":0.5998462923}}},{\\\"id\\\":\\\"54540703\\\",\\\"name\\\":\\\"(2025
+      QC)\\\",\\\"is_potentially_hazardous_asteroid\\\":false,\\\"estimated_diameter\\\":{\\\"kilometers\\\":{\\\"estimated_diameter_min\\\":0.0142743051,\\\"estimated_diameter_max\\\":0.0319183166}}}]}}\"},{\"role\":\"tool\",\"tool_call_id\":\"functions.now:1\",\"content\":\"\\\"2015-09-05T16:00:03.955837Z\\\"\"},{\"role\":\"assistant\",\"reasoning_content\":\"Now
+      I need to analyze the data according to the protocol:\\n\\n1. The scan found
+      22 asteroids near Earth on 2015-09-06.\\n2. Current system time is 2015-09-05T16:00:03.955837Z
+      (which is September 5, 2015, 4 PM UTC).\\n\\nLet me check for dangerous asteroids.
+      The criteria is:\\n- Diameter > 100m (0.1 km)\\n- AND is_potentially_hazardous_asteroid
+      = true\\n\\nLooking through the list:\\n1. (2002 FT6): diameter ~80-179m, but
+      NOT hazardous (false)\\n2. (2004 MO4): diameter ~28-62m, NOT hazardous\\n3.
+      (2009 BK2): diameter ~23-52m, NOT hazardous\\n4. (2010 YB): diameter ~179-400m,
+      AND is_potentially_hazardous_asteroid = true \u2190 THIS IS DANGEROUS!\\n5.
+      (2015 HQ11): diameter ~10-23m, NOT hazardous\\n6. (2015 NS13): diameter ~268-600m,
+      but NOT hazardous (false)\\n7. (2015 SF): diameter ~70-156m, NOT hazardous\\n8.
+      (2015 TJ21): diameter ~40-89m, NOT hazardous\\n9. (2016 BW14): diameter ~18-41m,
+      NOT hazardous\\n10. (2016 TR54): diameter ~102-229m, but NOT hazardous (false)\\n11.
+      (2017 TQ5): diameter ~8-18m, NOT hazardous\\n12. (2019 LL5): diameter ~516-1154m,
+      but NOT hazardous (false)\\n13. (2021 EE): diameter ~18-41m, NOT hazardous\\n14.
+      (2021 KZ2): diameter ~24-53m, NOT hazardous\\n15. (2021 QE2): diameter ~34-75m,
+      NOT hazardous\\n16. (2021 RA4): diameter ~36-81m, NOT hazardous\\n17. (2021
+      RS100): diameter ~5-11m, NOT hazardous\\n18. 612343 (2002 FT6): diameter ~78-175m,
+      NOT hazardous\\n19. (2022 KG6): diameter ~16-36m, NOT hazardous\\n20. (2022
+      RW): diameter ~55-123m, NOT hazardous\\n\\n\\n21. 803401 (2015 NS13): diameter
+      ~268-600m, NOT hazardous\\n22. (2025 QC): diameter ~14-32m, NOT hazardous\\n\\nOnly
+      (2010 YB) stands out as a legitimate threat with its hazardous classification
+      and significant size. I'll proceed with analyzing the critical timing details
+      for this high-risk asteroid.\\n\\nI determine the temporal impact window is
+      approximately 32 hours from the current system time, calculated from the 2015-09-05
+      16:00 UTC timestamp to the close approach date of 2015-09-06.\",\"content\":null,\"tool_calls\":[{\"id\":\"functions.trigger_alert:2\",\"type\":\"function\",\"function\":{\"name\":\"trigger_alert\",\"arguments\":\"{\\\"alert\\\":
+      \\\"IMMINENT THREAT: (2010 YB) detected.\\\"}\"}}]},{\"role\":\"tool\",\"tool_call_id\":\"functions.trigger_alert:2\",\"content\":\"{\\\"id\\\":\\\"h036of14a0D1\\\",\\\"time\\\":1770881752,\\\"topic\\\":\\\"hkpug94-realworld-pytest195aff05864f42bee8dd4231c0ca52b6\\\",\\\"message\\\":\\\"IMMINENT
+      THREAT: (2010 YB) detected.\\\"}\"}],\"model\":\"accounts/fireworks/models/kimi-k2p5\",\"stream\":false,\"tool_choice\":\"required\",\"tools\":[{\"type\":\"function\",\"function\":{\"name\":\"scan_sky\",\"description\":\"\",\"parameters\":{\"additionalProperties\":false,\"properties\":{\"date\":{\"format\":\"date\",\"type\":\"string\"}},\"required\":[\"date\"],\"type\":\"object\"},\"strict\":true}},{\"type\":\"function\",\"function\":{\"name\":\"trigger_alert\",\"description\":\"\",\"parameters\":{\"additionalProperties\":false,\"properties\":{\"alert\":{\"type\":\"string\"}},\"required\":[\"alert\"],\"type\":\"object\"},\"strict\":true}},{\"type\":\"function\",\"function\":{\"name\":\"now\",\"description\":\"\",\"parameters\":{\"additionalProperties\":false,\"properties\":{},\"type\":\"object\"}}},{\"type\":\"function\",\"function\":{\"name\":\"final_result\",\"description\":\"The
+      final response which ends this conversation\",\"parameters\":{\"properties\":{\"has_invoked_alert\":{\"default\":false,\"type\":\"boolean\"},\"reason\":{\"type\":\"string\"},\"error\":{\"default\":null,\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}]}},\"required\":[\"reason\"],\"type\":\"object\",\"additionalProperties\":false}}}]}"
+    headers:
+      Accept:
+      - application/json
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '10041'
       Content-Type:
       - application/json
       Host:
@@ -359,47 +599,34 @@ interactions:
   response:
     body:
       string: !!binary |
-        H4sIAAAAAAAA/41W227bOBD9lVm9bAJYrqibZT8USFu3SZs4G1tFsF0vDFqiLW5k0ivSTd0g++07
-        pCxfGqEo/GKRZ2bOXDgzTw7PnYET0LDv4c8N/Thww4hlbj/xicvm/fkiy7xsEQdOx5Hzf1imEZ8V
-        VHczuVqXTHMp8CqrGNUMdZFez0vCIOxHHWclc1YinGaZ3AitXi14xR5l9aBe2Sv16oGvuPvgryOj
-        opA8Y8oZ/PXkcJGzb87AQx1MKbpkzuDJqWTJjDaluNJUaCMjhWbCUMIPpKCk4GI5OxyP5CNcQUG/
-        MtAFg5xq2oVrpmHFgApabr+zwVRMxdtNVaEEqK3SbAWar9gAfI9ELkbFi1ISDzxv4PndJExCz/8C
-        ZxO2RuScVRB1LLIDIWLgj5vzqZhkVBhjx0piYydFElkpFVpfrytJs8LCYCErQ9CcI4FK8lwBV0fC
-        HXgsOKLxML29uR2Pb+/hzOr4xleoodxCAoXcVAroI93CnCqWgxTW7WznnXEL5gxDdOQbWN/Ou4ae
-        CVd5Eh0rf+BkeOZULPFzo1A9U3D2GojnrSDndMUQBxejdxjx77TKEXNuw3st5YOxqguUWxZWaYlZ
-        xEvShTPf83x4n8bnA/gv8VzS6686MLpND2qmwq9xIdzchgbnJ27sv4QFNawPbz75Fha4UQsstDDi
-        wZ9vDAotuiE60YGrCVxefLkYv7v9PAEX0oJbN03c937/Bq+txyeOTkVU64zg8o4Qq9Vz/eCl7bjB
-        jSYksBxj9MVaP0HC2ZwvYb7RICSmhFYPmNFDYKei1yiavDdqehi5KH5pL2lg6Uff8go9N2mJcL/G
-        xfDmntgQk8QNyUsc8RpgOo5qoOe7vt+iktTZJT1I7yKbXZckLbA6uaQP19cWFpHYJSQKW6B1gn0C
-        w+HPOIYN7NOXug5CN2rJBYka3N3Q4oLQ7UUtuLjBjS+sy0HsJm12e3vcBGvE+oKetAAxKzHxgzA4
-        Lf8eRqiVQJ0d34dPHywQIxS0JNv8fK/Bju8tA6TQVog+ZifxgtAjv1aQKFEnyo/g7q0lEbqB30bi
-        6nfsuDzHpsMX3DYi7EIV1zyj5b6dQMX+3fDKNAa+WjFsINgJaWZGShfSo75zeKvmHZ52vd3TBdt7
-        sGmKQyOiIm+eDVUHfthKuS7w1ljlwjTGfTM2N6hi10q79fvXFV8ujXLTtjbV0kqUrNKAUlpmsoR8
-        g51SAtcKFF8KdBonAI4T/p1ZGnXPr3lzvTXYIa100cW5paUsZxiX8sfZZ2fzYiNsRFR3R2NmTQ98
-        I7ldsyMInuz/4rwUGAa8PRFDCK2WmxW6gNacp6ljj6fOAKbO1c3N1Wg4SiG9HA8v0sFR2HMMaIYD
-        vjt1np3nzk632JTlc2dPmbygvOA4RWYVU5tSD4JfZXws9ZJwPeZrxpOHLSgza81cOgzLPV3ANyAY
-        rVwbbKgXGEzrhRluuEb8WKLvLkYfhmPT+pvSOw6CLRumtC29/FBnzfSAM/YtYwzHpB0POOyYKmSZ
-        n9tJcajEtTTbCceMbw9V2YWWHeRkB9hNatxC4HP6tn4hbbvEyd7wsyXh/GipuL9KL69GtsLDxDWY
-        w+swjlCN7otcPmLwbOnvysqWRGfqFFTNuPgq0cXZvqR0tWE/lsvf+IkJ5qqY1Zk0JXp4AeY5PDAx
-        w2WjEeg4m2YFRE9Waz2zELwnfS8xAhrLpTnz44iYxbBZTvcXvTDonCqYYZlQbp7dk5Nh+JB6Aw4J
-        eX4+hR9R+h8ihUeoNwsAAA==
+        H4sIAAAAAAAA/11TTXPaMBD9Kzs6JTO2I2Mw4Jke0px6aS+5dErHI6Q1VrEljySHUIb+9q6ckJCc
+        sPbz7XuPE9OKVWxRrNblssS0wHKVzlGpVMy227SY8fm6lHmzkoolzG7/oAxUL1sRMmn7ocOgraGU
+        dCgC0qx8ueSrVb5cFAnrrcKOyoWUdjTB3zXa4cG6vb+bUv5ur3ud7mfDIo5orZboWfXrxLRR+Mwq
+        TjPQe7FDVp2Ysx3Gad5rH4QJsceagCZCogdB8NZos6vfw48tgujQBWiFhy2igeD0bocOFfhR0kLf
+        jF13zOC7PcA3MEiJYGFw9kkrhEADGm1EBw792IWMFgVru1qKrvsMdiKzGY2MrPhs6qtf+qoiNh4H
+        vKqgyNsn3WdEP2WvuqhCuN3Y0zG0i502r0duWAUbOi6yDvfe0xWxBh5eNMEKfhiY8XyR8nXKywSE
+        D+isVnBDUQ4/v97CgQhRVCtJNzjo0IIApQkDVYJtIF+u0znnPdzgsyRWiFjI4zvQWt/aTt2CMAq0
+        rwcb6dbEyLFuxV/hlB19fdn5JbgRM3gYnYsY/ZHiNEX3SL3vKBePeVlxXvEigV7s4zrdD0IG+um1
+        ia0RpTbwr5hBa0fn4aajywmQMDBftVfIMrifVH8Xu7EuDqI7yKgwdMJgEO5IFDRoPEZ5BxINsw1L
+        iFuyS63Nk92jqicDRcrjIWd2Tl6lMmSc8296kmTat/WLNqTTlUGiW/Zoaq38pSFh48XS5LJ+CPVU
+        QvlZyXlsCGSAt9iyKKLRL3+2t0Qe4x8G1CSn0NGVJyaFbAn6pXie5+fzx/IrSP8BpS7ZpgcEAAA=
     headers:
       alt-svc:
       - h3=":443"; ma=86400
       cf-cache-status:
       - DYNAMIC
       cf-ray:
-      - 9cc6c3631912f472-LAX
+      - 9cca696b9df42f5e-LAX
       content-encoding:
       - gzip
       content-type:
       - application/json
       date:
-      - Wed, 11 Feb 2026 20:58:20 GMT
+      - Thu, 12 Feb 2026 07:35:57 GMT
       fireworks-cached-prompt-tokens:
       - '411'
       fireworks-prompt-tokens:
-      - '1908'
+      - '2600'
       fireworks-sampling-options:
       - '{"max_tokens": 32768, "temperature": 1.0, "top_k": 50, "top_p": 0.95, "min_p":
         0.0, "typical_p": 1.0, "frequency_penalty": 0.0, "presence_penalty": 0.0,
@@ -407,11 +634,11 @@ interactions:
         0.0, "cycle_base": 0.0, "cycle_allowed_length": 0, "cycle_sequence_breakers":
         []}'
       fireworks-server-processing-time:
-      - '5.714'
+      - '4.609'
       fireworks-server-received-timestamp:
-      - '1770843494.9255803'
+      - '1770881752.916579'
       fireworks-server-time-to-first-token:
-      - '0.565'
+      - '2.837'
       fireworks-speculation-prompt-matched-tokens:
       - '0'
       server:
@@ -423,7 +650,7 @@ interactions:
       via:
       - 1.1 google
       x-envoy-upstream-service-time:
-      - '5715'
+      - '4610'
       x-ratelimit-limit-requests:
       - '60'
       x-ratelimit-limit-tokens-generated:
@@ -437,9 +664,46 @@ interactions:
       x-ratelimit-remaining-tokens-generated:
       - '12000'
       x-ratelimit-remaining-tokens-prompt:
-      - '58092'
+      - '57400'
       x-request-id:
-      - 3a490909-4263-45ec-9821-eb9bfcc0cf63
+      - 5389676e-3e68-4edd-a2bb-320496c1f8cd
+    status:
+      code: 200
+      message: OK
+- request:
+    body: ''
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Host:
+      - ntfy.sh
+      User-Agent:
+      - python-httpx/0.28.1
+    method: GET
+    uri: https://ntfy.sh/hkpug94-realworld-pytest195aff05864f42bee8dd4231c0ca52b6/json?poll=1
+  response:
+    body:
+      string: '{"id":"h036of14a0D1","time":1770881752,"expires":1770924952,"event":"message","topic":"hkpug94-realworld-pytest195aff05864f42bee8dd4231c0ca52b6","title":"ASTEROID
+        DETECTED","message":"IMMINENT THREAT: (2010 YB) detected.","priority":5}
+
+        '
+    headers:
+      Access-Control-Allow-Origin:
+      - '*'
+      Connection:
+      - keep-alive
+      Content-Type:
+      - application/x-ndjson; charset=utf-8
+      Date:
+      - Thu, 12 Feb 2026 07:35:58 GMT
+      Server:
+      - nginx
+      Transfer-Encoding:
+      - chunked
     status:
       code: 200
       message: OK

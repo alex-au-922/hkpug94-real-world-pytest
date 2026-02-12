@@ -3,6 +3,7 @@ import socket
 import ssl
 from unittest.mock import patch
 
+import certifi
 import pytest
 import trustme
 from pytest_httpserver import HTTPServer
@@ -33,6 +34,11 @@ def test_model_id() -> str:
     return "fireworks:accounts/fireworks/models/kimi-k2p5"
 
 
+@pytest.fixture
+def ancient_big_asteroids_date() -> str:
+    return "2015-09-06"
+
+
 @pytest.fixture(scope="session")
 def real_target_hosts() -> list[str]:
     return ["api.nasa.gov", "ntfy.sh"]
@@ -45,29 +51,51 @@ def fake_target_host() -> str:
 
 @pytest.fixture(scope="session")
 def httpserver_ssl_context(real_target_hosts: list[str], fake_target_host: str):
-    """Patch pytest-httpserver's SSL Context"""
+    """
+    Creates a Hybrid SSL Context:
+    1. Generates a fake CA for our intercepted domains.
+    2. Merges it with the Real System CA Bundle (certifi).
+    3. Configures the environment so httpx trusts BOTH.
+    """
+    # 1. Create the Fake CA and Server Certs
     ca = trustme.CA()
-
     server_context = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
     server_cert = ca.issue_cert(fake_target_host, *real_target_hosts)
     server_cert.configure_cert(server_context)
 
-    # The client needs a context that trusts the CA
-    client_context = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
-    ca.configure_trust(client_context)
+    # 2. Create a "Combined" CA Bundle (System + Fake)
+    # This allows the client to talk to localhost (Fake CA) AND api.nasa.gov (System CA)
+    import tempfile
 
-    # Monkeypatch the default ssl context used by clients like 'requests'
-    # so they automatically trust our CA
+    with tempfile.NamedTemporaryFile(mode="wb", delete=False) as combined_cert_file:
+        # Read the real system/certifi bundle
+        with open(certifi.where(), "rb") as system_cert_file:
+            combined_cert_file.write(system_cert_file.read())
+
+        # Append our fake CA
+        combined_cert_file.write(b"\n")
+        combined_cert_file.write(ca.cert_pem.bytes())
+
+        combined_bundle_path = combined_cert_file.name
+
+    # 3. Patch the Environment to use this Combined Bundle
+    # We patch SSL_CERT_FILE (standard) and REQUESTS_CA_BUNDLE (requests/httpx legacy)
+    patch_dict = {
+        "SSL_CERT_FILE": combined_bundle_path,
+        "REQUESTS_CA_BUNDLE": combined_bundle_path,
+    }
+
+    # 4. Also force the default SSL context for libraries that ignore env vars (like standard urllib)
+    # We create a context that trusts the combined bundle
+    client_context = ssl.create_default_context(cafile=combined_bundle_path)
     ssl._create_default_https_context = lambda: client_context
 
-    with (
-        ca.cert_pem.tempfile() as ca_path,
-        patch.dict(
-            os.environ,
-            {"REQUESTS_CA_BUNDLE": str(ca_path), "SSL_CERT_FILE": str(ca_path)},
-        ),
-    ):
-        yield server_context
+    try:
+        with patch.dict(os.environ, patch_dict):
+            yield server_context
+    finally:
+        # Cleanup the temp file
+        os.unlink(combined_bundle_path)
 
 
 @pytest.fixture
