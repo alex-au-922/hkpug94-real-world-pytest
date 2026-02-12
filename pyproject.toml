@@ -7,21 +7,28 @@ requires-python = ">=3.13"
 dependencies = [
     "click>=8.1.0",
     "httpx>=0.28.1",
+    "httpx-auth>=0.23.1",
     "httpx-retries>=0.4.5",
     "pydantic>=2.0.0",
+    "pydantic-ai>=1.58.0",
+    "pydantic-settings>=2.12.0",
+    "requests>=2.32.5",
 ]
 
-[tool.pytest.ini_options]
+[tool.pytest]
 pythonpath = ["src"]
+env_files = [".env", ".test.env"]
 
 [dependency-groups]
 dev = [
-    "pydantic-ai>=1.58.0",
+    "hookdns>=2.0.1",
     "pytest>=9.0.2",
     "pytest-asyncio>=1.3.0",
     "pytest-cov>=7.0.0",
-    "pytest-localserver>=0.10.0",
+    "pytest-env>=1.3.0",
+    "pytest-httpserver>=1.1.4",
     "pytest-recording>=0.13.4",
+    "pytest-vcr-delete-on-fail>=2.0.0",
     "time-machine>=3.2.0",
     "trustme>=1.2.1",
 ]

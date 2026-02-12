@@ -1,76 +1,85 @@
-import pytest
-import time_machine
-import sys
 import os
-import threading
-import trustme
+import socket
 import ssl
 from unittest.mock import patch
-from http.server import HTTPServer, BaseHTTPRequestHandler
-from hookdns import hosts
-from github_client import GitHubClient
+
+import pytest
+import trustme
+from pytest_httpserver import HTTPServer
+
+
+@pytest.fixture(scope="module")
+def vcr_config():
+    """Update the VCR to filter out auth headers"""
+    return {
+        # IMPORTANT: Replace real API key with "DUMMY" in the YAML file
+        # 1. Scrub Headers (For OpenAI / Bearer Tokens)
+        "filter_headers": [
+            ("authorization", "Bearer DUMMY_OPENAI_KEY"),
+            ("api-key", "DUMMY_AZURE_KEY"),
+        ],
+        # 2. Scrub URL Query Params (For NASA & Pentagon)
+        # This replaces the value with 'clean' in the cassette
+        "filter_query_parameters": [
+            ("api_key", "DUMMY_NASA_KEY"),  # Since we use QueryApiKey for NASA too
+        ],
+        "ignore_hosts": ["testserver"],  # Don't record localhost traffic
+        "record_mode": "once",
+    }
+
 
 @pytest.fixture(scope="session")
-def ca():
-    """Generates a fake Certificate Authority for our tests."""
-    return trustme.CA()
+def test_model_id() -> str:
+    return "fireworks:accounts/fireworks/models/kimi-k2p5"
+
 
 @pytest.fixture(scope="session")
-def server_cert(ca):
-    """Generates a fake server certificate for localhost."""
-    return ca.issue_cert("localhost", "127.0.0.1", "api.github.com", "api.example.com")
+def real_target_hosts() -> list[str]:
+    return ["api.nasa.gov", "ntfy.sh"]
 
-class MockServerHandler(BaseHTTPRequestHandler):
-    def do_GET(self):
-        self.send_response(200)
-        self.send_header("Content-type", "application/json")
-        self.end_headers()
-        self.wfile.write(b'{"message": "Hello from Localhost Mock!", "status": "intercepted"}')
 
 @pytest.fixture(scope="session")
-def mock_server(server_cert):
-    """
-    Spins up a REAL HTTPS server on localhost:8888.
-    """
-    httpd = HTTPServer(("127.0.0.1", 8888), MockServerHandler)
-    
-    # Wrap in SSL using our fake cert
-    # This makes it a valid HTTPS server!
-    ctx = ssl.create_default_context(ssl.Purpose.CLIENT_AUTH)
-    server_cert.configure_cert(ctx)
-    httpd.socket = ctx.wrap_socket(httpd.socket, server_side=True)
+def fake_target_host() -> str:
+    return "127.0.0.1"
 
-    thread = threading.Thread(target=httpd.serve_forever)
-    thread.daemon = True
-    thread.start()
-    yield httpd
-    httpd.shutdown()
 
-@pytest.fixture()
-def chaos_dns(mock_server, ca):
-    """
-    The Full "Last Mile" Solution:
-    1. HookDNS redirects 'api.github.com' -> '127.0.0.1' (DNS Spoofing).
-    2. We patch the port to 8888 because we can't bind 443 in CI.
-    3. Trustme injects our Fake CA into the SSL Context so the client trusts us.
-    
-    This allows us to test the *exact* code that runs in production (which hits api.github.com)
-    against our local mock server, without changing a single line of application code.
-    """
-    
-    # Magic Step: Trust the Fake CA globally for this test session
-    with ca.cert_pem.tempfile() as ca_bundle:
-        # Use patch.dict to safely set/unset env vars
-        with patch.dict(os.environ, {"SSL_CERT_FILE": str(ca_bundle), "REQUESTS_CA_BUNDLE": str(ca_bundle)}):
-            
-            # Save original URL
-            original_base = GitHubClient.BASE_URL
-            
-            # Redirect domain to localhost IP
-            with hosts({"api.github.com": "127.0.0.1", "api.example.com": "127.0.0.1"}):
-                 # Patch the URL to use our local port
-                GitHubClient.BASE_URL = "https://api.github.com:8888"
-                try:
-                    yield
-                finally:
-                    GitHubClient.BASE_URL = original_base
+@pytest.fixture(scope="session")
+def httpserver_ssl_context(real_target_hosts: list[str], fake_target_host: str):
+    """Patch pytest-httpserver's SSL Context"""
+    ca = trustme.CA()
+
+    server_context = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
+    server_cert = ca.issue_cert(fake_target_host, *real_target_hosts)
+    server_cert.configure_cert(server_context)
+
+    # The client needs a context that trusts the CA
+    client_context = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+    ca.configure_trust(client_context)
+
+    # Monkeypatch the default ssl context used by clients like 'requests'
+    # so they automatically trust our CA
+    ssl._create_default_https_context = lambda: client_context
+
+    with (
+        ca.cert_pem.tempfile() as ca_path,
+        patch.dict(
+            os.environ,
+            {"REQUESTS_CA_BUNDLE": str(ca_path), "SSL_CERT_FILE": str(ca_path)},
+        ),
+    ):
+        yield server_context
+
+
+@pytest.fixture
+def socket_redirect(httpserver: HTTPServer, fake_target_host: str):
+    real_socket_connect = socket.socket.connect
+
+    def redirect_connect(self, address):
+        ip, port = address
+        # Only intercept our specific target IP and the HTTPS port
+        if ip == fake_target_host and port == 443:
+            return real_socket_connect(self, (ip, httpserver.port))
+        return real_socket_connect(self, address)
+
+    with patch("socket.socket.connect", new=redirect_connect):
+        yield httpserver

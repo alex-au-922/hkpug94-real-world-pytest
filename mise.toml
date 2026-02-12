@@ -1,5 +1,8 @@
 [tools]
 python = "3.12"
 uv = "latest"
-node = "lts"
-pnpm = "latest"
+marp-cli = "latest"
+
+[tasks.pdf-gen]
+description = "Generate the pdf from slides.md with marp"
+run = "marp --pdf-notes docs/new_SLIDES.md"
